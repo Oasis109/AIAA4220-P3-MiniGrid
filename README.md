@@ -1,4 +1,6 @@
-# MiniGrid DoorKey：PPO 与课程学习
+# AIAA4220-P3-MiniGrid
+
+MiniGrid DoorKey：PPO 与课程学习
 
 AIAA4220 期末仿真项目。研究问题：**在总计 100 万训练环境步的预算下，先在 5×5 上学习，能否改善 6×6 的学习效率与 8×8 的零样本泛化？**
 
