@@ -1,0 +1,31 @@
+{
+  "kind": "smoke",
+  "seeds": [
+    0
+  ],
+  "total_steps": 64,
+  "curriculum_steps": 32,
+  "eval_interval": 32,
+  "n_envs": 2,
+  "torch_threads": 1,
+  "validation_episode_seeds": [
+    10000,
+    10001
+  ],
+  "test_episode_seeds": [
+    100000,
+    100001
+  ],
+  "ppo": {
+    "learning_rate": 0.0003,
+    "n_steps": 16,
+    "batch_size": 16,
+    "n_epochs": 1,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5
+  }
+}
