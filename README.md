@@ -2,7 +2,7 @@
 
 AIAA4220 期末仿真项目。研究问题：**在总计 100 万训练环境步的预算下，先在 5×5 上学习，能否改善 6×6 的学习效率与 8×8 的零样本泛化？**
 
-本项目包含可运行的实验流程，不包含已验证的性能提升。`smoke` 输出仅用于检查程序，不可作为课程实验结论。
+本项目包含可运行的实验流程。2026-11-12 已在本机完成两种方法各 3 个种子的正式实验，结果说明见 `docs/VERIFICATION.md`。训练输出与模型仅保存在本地，不纳入代码仓库。`smoke` 输出仅用于检查程序，不可作为课程实验结论。
 
 ## 1. 环境安装
 
@@ -15,7 +15,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-如果当前目录已由 Codex 安装 `.venv`，直接激活即可。项目默认 CPU，每次运行只用一个 PyTorch 线程，适合先在笔记本试跑。Linux/NVIDIA 可传 `--device cuda`，但先测吞吐量再决定；MPS 也应先做兼容性验证。
+如果当前目录已由 Codex 安装 `.venv`，直接激活即可；从 GitHub 克隆后需要重新创建虚拟环境。项目默认 CPU，每次运行只用一个 PyTorch 线程，适合先在笔记本试跑。Linux/NVIDIA 可传 `--device cuda`，但先测吞吐量再决定；MPS 也应先做兼容性验证。
 
 `requirements.txt` 固定直接依赖；`requirements-lock-macos-arm64.txt`（如果存在）记录本机完整依赖。其他平台使用 requirements.txt 安装，并保存自己的 pip freeze，不要盲用 Mac 的平台锁文件。每次实验还会自动保存完整环境快照。
 
