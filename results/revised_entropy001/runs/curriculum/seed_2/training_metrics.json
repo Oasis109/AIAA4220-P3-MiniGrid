@@ -1,0 +1,7 @@
+{
+  "normalized_training_auc": 0.84175,
+  "first_80_percent_steps": 250000,
+  "training_seconds": 652.1045163349481,
+  "evaluation_seconds": 36.03905924921855,
+  "total_wall_seconds": 689.0059701249702
+}

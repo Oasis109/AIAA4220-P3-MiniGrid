@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "config": "configs/formal_entropy001.json",
+  "concurrent_jobs": 2,
+  "started_utc": "2026-11-13T07:28:32Z",
+  "jobs": [
+    {
+      "method": "baseline",
+      "seed": 2,
+      "status": "complete",
+      "returncode": 0
+    },
+    {
+      "method": "curriculum",
+      "seed": 2,
+      "status": "complete",
+      "returncode": 0
+    },
+    {
+      "method": "baseline",
+      "seed": 0,
+      "status": "complete",
+      "returncode": 0
+    },
+    {
+      "method": "curriculum",
+      "seed": 0,
+      "status": "complete",
+      "returncode": 0
+    },
+    {
+      "method": "baseline",
+      "seed": 1,
+      "status": "complete",
+      "returncode": 0
+    },
+    {
+      "method": "curriculum",
+      "seed": 1,
+      "status": "complete",
+      "returncode": 0
+    }
+  ],
+  "finished_utc": "2026-11-13T08:13:12Z"
+}

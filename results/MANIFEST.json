@@ -1,0 +1,1172 @@
+[
+  {
+    "path": "original_entropy000/runs/analysis.log",
+    "source": "runs/formal/analysis.log",
+    "bytes": 43,
+    "sha256": "7fb8cc3e1158baee9b11b9139320410b896c6c4e3e09ae3e7face52d2976fb59"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/environment.freeze.txt",
+    "source": "runs/formal/baseline/seed_0/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/final_episodes.csv",
+    "source": "runs/formal/baseline/seed_0/final_episodes.csv",
+    "bytes": 14487,
+    "sha256": "05c076feb3498119fd33316e8a38c3c1fddb9780e80d38c00fcec1f39a7514e1"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/learning_curve.csv",
+    "source": "runs/formal/baseline/seed_0/learning_curve.csv",
+    "bytes": 1818,
+    "sha256": "a3b2e5e7db72ea0e59358e21c784cdeb06c7b3eb4560ed9779c39d90b3219c22"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/logs/progress.csv",
+    "source": "runs/formal/baseline/seed_0/logs/progress.csv",
+    "bytes": 192519,
+    "sha256": "11f8dfc854af0aa8058ea92e38f3304a84bbbb80152ac57243dbc9265bdc8053"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/metadata.json",
+    "source": "runs/formal/baseline/seed_0/metadata.json",
+    "bytes": 4600,
+    "sha256": "f6a8ac1a3a27c667a613faf28c3818883ca3d1ddb74f3eab5d6b41a6f8dfe4a4"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/baseline/seed_0/monitor/initial/0.monitor.csv",
+    "bytes": 359033,
+    "sha256": "cc542b51525272297a7cf43e06166a44ad7d42f6347ad529e92d6f075ecae319"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/baseline/seed_0/monitor/initial/1.monitor.csv",
+    "bytes": 357407,
+    "sha256": "9ea9adcb3068163e97396cd86e67df6ac84feeb62b65a2d973b654258160626a"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/baseline/seed_0/monitor/initial/2.monitor.csv",
+    "bytes": 358006,
+    "sha256": "62db81fd2d6b63ee3b1432c9b98aab055edd94f386949147019b679190b71252"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/baseline/seed_0/monitor/initial/3.monitor.csv",
+    "bytes": 358129,
+    "sha256": "2f97c246d36e693fe547391c2dafe11381ca70dcf6cc5d26e573caf702db334c"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/training_metrics.json",
+    "source": "runs/formal/baseline/seed_0/training_metrics.json",
+    "bytes": 206,
+    "sha256": "7c92be1137585c82aa777edbc540d3687148050c95acb5c1425e1f070da2d0dc"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_0/validation_episodes.csv",
+    "source": "runs/formal/baseline/seed_0/validation_episodes.csv",
+    "bytes": 157089,
+    "sha256": "0d524e1e8773ee79c79701d6efbb966b4dd225ef3e06cf7aa8f9474d18a013c1"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/environment.freeze.txt",
+    "source": "runs/formal/baseline/seed_1/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/final_episodes.csv",
+    "source": "runs/formal/baseline/seed_1/final_episodes.csv",
+    "bytes": 14576,
+    "sha256": "2580240c7769aeabb6022ceb928d4e38c336f004472e4f2cf2c579c74ec90dbc"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/learning_curve.csv",
+    "source": "runs/formal/baseline/seed_1/learning_curve.csv",
+    "bytes": 1843,
+    "sha256": "289e0b4b40dbffcdb37e87f9579433d70f06fd513a9442e85c8c37235856db7a"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/logs/progress.csv",
+    "source": "runs/formal/baseline/seed_1/logs/progress.csv",
+    "bytes": 191608,
+    "sha256": "08b3ff62a76126fea58950fcfacb2cd39c8213fd09c4e15bec8606a3b0b8fddf"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/metadata.json",
+    "source": "runs/formal/baseline/seed_1/metadata.json",
+    "bytes": 4600,
+    "sha256": "abe6de2e54a782d118803b84f2b028de0364cb498c3acf306ade51aeeb7b4f60"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/baseline/seed_1/monitor/initial/0.monitor.csv",
+    "bytes": 334810,
+    "sha256": "96b094c7c5be6f77b2c4eb56d90703aae9b0a1e6492b8dac52112c8b3e80d1cd"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/baseline/seed_1/monitor/initial/1.monitor.csv",
+    "bytes": 331409,
+    "sha256": "9a87f3ddc8be23d3c18ca82a250d0b1544d106b2e301b7f9823391fb6fa951d2"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/baseline/seed_1/monitor/initial/2.monitor.csv",
+    "bytes": 333537,
+    "sha256": "1ebf4989a3623b38a7866d69ce2ab20930e3016d6b5321e21683457f02acaf56"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/baseline/seed_1/monitor/initial/3.monitor.csv",
+    "bytes": 333371,
+    "sha256": "9b3d65fb882e1758b0470fdf2e36c3c4282df930940ad0555f51a792fc5acc11"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/training_metrics.json",
+    "source": "runs/formal/baseline/seed_1/training_metrics.json",
+    "bytes": 202,
+    "sha256": "3b986bea6cbf99846fd64d61b9b98346c03e1753d1babd12cb59dbf160adf870"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_1/validation_episodes.csv",
+    "source": "runs/formal/baseline/seed_1/validation_episodes.csv",
+    "bytes": 156954,
+    "sha256": "3689cc1f78bb974b1fdfc5255d820977c01801474fbc8274d0f0000f514c8d25"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/environment.freeze.txt",
+    "source": "runs/formal/baseline/seed_2/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/final_episodes.csv",
+    "source": "runs/formal/baseline/seed_2/final_episodes.csv",
+    "bytes": 14101,
+    "sha256": "df2dc54c3dbda9265eab2630ad81725274d20fbaf59b5ddb9d057b3e8979b41e"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/learning_curve.csv",
+    "source": "runs/formal/baseline/seed_2/learning_curve.csv",
+    "bytes": 1559,
+    "sha256": "6dad15f2f839c113892cdb239caf9574dcf0de327993f485fa98825e18d5efd9"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/logs/progress.csv",
+    "source": "runs/formal/baseline/seed_2/logs/progress.csv",
+    "bytes": 181657,
+    "sha256": "ad5d3ff33a0c7cf890dfa2371d1e1075a493908df9a12e1e25ddbc8d655b08c2"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/metadata.json",
+    "source": "runs/formal/baseline/seed_2/metadata.json",
+    "bytes": 4600,
+    "sha256": "411879211ec5e06ead1985f9c88f121a9f114dc2af4db4dae91b7feed712ff1d"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/baseline/seed_2/monitor/initial/0.monitor.csv",
+    "bytes": 13762,
+    "sha256": "8e07368bcea75017ce5cf257e767f2e7ec42678998535abdb10e10cb31971521"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/baseline/seed_2/monitor/initial/1.monitor.csv",
+    "bytes": 13788,
+    "sha256": "c8143c7741e30247dd72f62d1286bc9524d989320b20df4d6a66e20cf1690a10"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/baseline/seed_2/monitor/initial/2.monitor.csv",
+    "bytes": 13760,
+    "sha256": "59211a9960a17853138c5e919cac441c0a4dc21a8ec015747f80a2080cd6e0db"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/baseline/seed_2/monitor/initial/3.monitor.csv",
+    "bytes": 13762,
+    "sha256": "ab3e7a6be6d0e3664b22630197fc7dc9258ee8351aff0b609ead4a414dd6cb5f"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/training_metrics.json",
+    "source": "runs/formal/baseline/seed_2/training_metrics.json",
+    "bytes": 198,
+    "sha256": "8303c82a4fdb304a01fc14fa14f9afd34b3391705a560ccef3e1c6bb40b544be"
+  },
+  {
+    "path": "original_entropy000/runs/baseline/seed_2/validation_episodes.csv",
+    "source": "runs/formal/baseline/seed_2/validation_episodes.csv",
+    "bytes": 155001,
+    "sha256": "70f0b9eded6f83f34584219329818660db7dd72726eb9f353605ff1b379f8d58"
+  },
+  {
+    "path": "original_entropy000/runs/completion_status.json",
+    "source": "runs/formal/completion_status.json",
+    "bytes": 89,
+    "sha256": "35c2925956ca6267245208f22d587a8145ba2d7ab8c3f5ba08672b924108c55b"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/environment.freeze.txt",
+    "source": "runs/formal/curriculum/seed_0/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/final_episodes.csv",
+    "source": "runs/formal/curriculum/seed_0/final_episodes.csv",
+    "bytes": 14858,
+    "sha256": "3757f675a4ff39ceeb3d0f88e20a61f40e773941267a558f231e3ef86f6e5185"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/learning_curve.csv",
+    "source": "runs/formal/curriculum/seed_0/learning_curve.csv",
+    "bytes": 1857,
+    "sha256": "8405f02cd5949da6f4e958f944062678980c25c0848de1273efc04f0f6cc75ea"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/logs/progress.csv",
+    "source": "runs/formal/curriculum/seed_0/logs/progress.csv",
+    "bytes": 193065,
+    "sha256": "8f7e1cafc2f27dd9f1e07f0f607aa03b75a31a2a75eab63d936fd19402906e2e"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/metadata.json",
+    "source": "runs/formal/curriculum/seed_0/metadata.json",
+    "bytes": 4602,
+    "sha256": "479b169d72d36e5697757c5a67971f30e3940c0c82e90b1bea8961a0c76cf976"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/initial/0.monitor.csv",
+    "bytes": 81460,
+    "sha256": "8f8683d334ded40273a71a89d4b64052b26ba45e1dd91e2727a99c752ef02309"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/initial/1.monitor.csv",
+    "bytes": 81280,
+    "sha256": "307c466910ce8b43870fcf9a83ae3a5cc17d56904e55eabd737bf1201fbf00aa"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/initial/2.monitor.csv",
+    "bytes": 80857,
+    "sha256": "ca7381257471de19031eb5776d2e3b5e8cd4ea4111b6cb59b831f72b824b1303"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/initial/3.monitor.csv",
+    "bytes": 80062,
+    "sha256": "6522d689b2e539c5c8cae42f381e8ff542cc000853ce46566b53b5168dc06b27"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/target/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/target/0.monitor.csv",
+    "bytes": 321658,
+    "sha256": "cab34e22809367e1a13a3b3e658432b51595234fde55d7f013b6415b4c383c1a"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/target/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/target/1.monitor.csv",
+    "bytes": 322054,
+    "sha256": "383b0e0256d8be391478799c9c179aaab2aac6364090d6aef5f7cbd42d648e67"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/target/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/target/2.monitor.csv",
+    "bytes": 319719,
+    "sha256": "2cc8760eecd04d55195d3373302dc0fb16c4639559a8fcdfd72b844255b307c0"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/monitor/target/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_0/monitor/target/3.monitor.csv",
+    "bytes": 320853,
+    "sha256": "ea220226eda2e761a31356bd11afaa9def6c423033278d8a0ba5ff5f802bbd24"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/training_metrics.json",
+    "source": "runs/formal/curriculum/seed_0/training_metrics.json",
+    "bytes": 202,
+    "sha256": "945200ee0c01747799e15c440bd9441a79b7d56f1e3be98d03111da53fba621c"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_0/validation_episodes.csv",
+    "source": "runs/formal/curriculum/seed_0/validation_episodes.csv",
+    "bytes": 161413,
+    "sha256": "a1a42d3392988ffa49278576db23e8f22d0e060dbffc37900b149e3852512f12"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/environment.freeze.txt",
+    "source": "runs/formal/curriculum/seed_1/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/final_episodes.csv",
+    "source": "runs/formal/curriculum/seed_1/final_episodes.csv",
+    "bytes": 14958,
+    "sha256": "5f69eb45dc59231ae2446d2486d3933470fa3ad5255e1eeccee366493f085f70"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/learning_curve.csv",
+    "source": "runs/formal/curriculum/seed_1/learning_curve.csv",
+    "bytes": 1908,
+    "sha256": "a422ca2bebad725a57bfe38b0f5b1e0da0462237527bfe94e2930700ae93ac82"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/logs/progress.csv",
+    "source": "runs/formal/curriculum/seed_1/logs/progress.csv",
+    "bytes": 192200,
+    "sha256": "3832106f6f517139562255e6b6bd7b56805d66e661b30a15c52f01977f6ffd19"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/metadata.json",
+    "source": "runs/formal/curriculum/seed_1/metadata.json",
+    "bytes": 4602,
+    "sha256": "803d0489de192ad9e08ae2f7a5a2f7c9feb7fdf7c17beb6189c7e89ad963b9a2"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/initial/0.monitor.csv",
+    "bytes": 49696,
+    "sha256": "3e4e531a38abb5c893be103a773b992b887ca0d5d49c34bf67418a64bf5f5981"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/initial/1.monitor.csv",
+    "bytes": 49445,
+    "sha256": "af000d892f76f75d363106b8ce817d05c5d5e6db532c0a7ec5749266a64e43fd"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/initial/2.monitor.csv",
+    "bytes": 50543,
+    "sha256": "a2eafc37263bb100cac79db4a1c30eb4d8a56ca584570baf4716f33f5405a965"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/initial/3.monitor.csv",
+    "bytes": 49886,
+    "sha256": "43dc624242ba3693ffa12d3221dd2fdab2269c6c2772d633627d931384f8b839"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/target/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/target/0.monitor.csv",
+    "bytes": 310725,
+    "sha256": "20005feb4d1d3c440bad376241cdc5290718bcd1d59b8c5042c7d5f04637d067"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/target/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/target/1.monitor.csv",
+    "bytes": 307172,
+    "sha256": "78198cd474a3f65ff99a92d1f2342ec88b03d55bd60a72bbd817046701d31c2d"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/target/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/target/2.monitor.csv",
+    "bytes": 310406,
+    "sha256": "b4ea4792a84535261e247bb62b79847ba055d188347255097a695bdacb4f8c2a"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/monitor/target/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_1/monitor/target/3.monitor.csv",
+    "bytes": 309652,
+    "sha256": "96bd88d4c4fb201fc2a42f95babb14ba27d5dfd3464b940e4521c869744860c5"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/training_metrics.json",
+    "source": "runs/formal/curriculum/seed_1/training_metrics.json",
+    "bytes": 203,
+    "sha256": "4de25796bcfd3b2de3ff08f0617074a1e01a62353b5af13a7d15da815428c01d"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_1/validation_episodes.csv",
+    "source": "runs/formal/curriculum/seed_1/validation_episodes.csv",
+    "bytes": 161280,
+    "sha256": "c6043ac29507141f18829365590f04fb10fb08b31583ec87000972713cc39056"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/environment.freeze.txt",
+    "source": "runs/formal/curriculum/seed_2/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/final_episodes.csv",
+    "source": "runs/formal/curriculum/seed_2/final_episodes.csv",
+    "bytes": 14921,
+    "sha256": "eca28d1f8c2f98bc95ffb0a1cd2a23174606daf8147ced110f5372536bc53b5b"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/learning_curve.csv",
+    "source": "runs/formal/curriculum/seed_2/learning_curve.csv",
+    "bytes": 1874,
+    "sha256": "039acc642a8807c14148d667006f30c3f9adab16c61487c68a4e788fba9c777c"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/logs/progress.csv",
+    "source": "runs/formal/curriculum/seed_2/logs/progress.csv",
+    "bytes": 192175,
+    "sha256": "961d26ee994a9942f593533f5ee9872cbbbf097144e067fbafc36ec337f878b1"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/metadata.json",
+    "source": "runs/formal/curriculum/seed_2/metadata.json",
+    "bytes": 4602,
+    "sha256": "e34523177f3a1305357b3866e5de9607daf281fabb94893bed91f87d8fdad48b"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/initial/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/initial/0.monitor.csv",
+    "bytes": 67360,
+    "sha256": "990c02fe18efdbdb3cd24508e9d74641d34d0ad974492c8e12fbbebbf9d49a65"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/initial/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/initial/1.monitor.csv",
+    "bytes": 67715,
+    "sha256": "71df55415e0cf3f0b8e9aae01d6c318e9a9e0d13d0dc72fb026a6acf5d948942"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/initial/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/initial/2.monitor.csv",
+    "bytes": 67173,
+    "sha256": "3953965ecf3a37175ff7d60609455d3409feb71029af951de297d794cf034dce"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/initial/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/initial/3.monitor.csv",
+    "bytes": 66791,
+    "sha256": "8f3941cf796ac19d76bb76390aa35f904e193eef1fa9a3b9e06873e8209bdf79"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/target/0.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/target/0.monitor.csv",
+    "bytes": 310947,
+    "sha256": "092c1a26deafde703b226cd4f08065a9fc2d40323a0b9f0a515cd490a06872fe"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/target/1.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/target/1.monitor.csv",
+    "bytes": 312081,
+    "sha256": "b0ad1c743d7d49d6ff3c603bd0511c702a4a391fe43d7886f3c0d759b70d04ca"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/target/2.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/target/2.monitor.csv",
+    "bytes": 309263,
+    "sha256": "1d4f6483b35f9b90b4b7acc7759aba0fe47f7aa87cfd4a790fc7606d0c701956"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/monitor/target/3.monitor.csv",
+    "source": "runs/formal/curriculum/seed_2/monitor/target/3.monitor.csv",
+    "bytes": 310237,
+    "sha256": "aa7ad1bc0b65f5cb31d3e87beb8eafbec0723fec9839f4d509f9f4edc3fa58f1"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/training_metrics.json",
+    "source": "runs/formal/curriculum/seed_2/training_metrics.json",
+    "bytes": 203,
+    "sha256": "29c2aef2875aac30d8c1f9633c24d902698b9d1a8c7ef95ff209ea7cc4b48338"
+  },
+  {
+    "path": "original_entropy000/runs/curriculum/seed_2/validation_episodes.csv",
+    "source": "runs/formal/curriculum/seed_2/validation_episodes.csv",
+    "bytes": 161281,
+    "sha256": "fc0fb443841e53fde7b027e45c205e8d8047d77d677c4e4ebeecdb65e92b9d04"
+  },
+  {
+    "path": "original_entropy000/analysis/analysis_notes.json",
+    "source": "outputs/formal/analysis_notes.json",
+    "bytes": 581,
+    "sha256": "84284f9538e7cc9c2a57251822d9690bebc5b9f0b9b177d8ea98aaab79e50be3"
+  },
+  {
+    "path": "original_entropy000/analysis/final_success.png",
+    "source": "outputs/formal/final_success.png",
+    "bytes": 43992,
+    "sha256": "2480c2d92c033116f2493d4df2b44dadfdfae13be8e9c801aad0bfbe1e54bc5c"
+  },
+  {
+    "path": "original_entropy000/analysis/learning_curves.png",
+    "source": "outputs/formal/learning_curves.png",
+    "bytes": 200852,
+    "sha256": "ec4c349d140d50d4494fc3e8fe50394a8ba9c78fbc4b69a3c7be48ac0bdd0af4"
+  },
+  {
+    "path": "original_entropy000/analysis/paired_comparison.csv",
+    "source": "outputs/formal/paired_comparison.csv",
+    "bytes": 625,
+    "sha256": "755779cadd9bb81b7eba3c3b06fcb86ebc4e2c646d17802e90c199ab52159ab8"
+  },
+  {
+    "path": "original_entropy000/analysis/per_seed_summary.csv",
+    "source": "outputs/formal/per_seed_summary.csv",
+    "bytes": 1742,
+    "sha256": "932c51a94123c5dff0b7728b59bd991fc70e8a71a1d6c3be49a7fdb55cc6263c"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/baseline_episode100000.json",
+    "source": "outputs/formal/seed2_demo/baseline_episode100000.json",
+    "bytes": 76881,
+    "sha256": "87209905406fe45a8cb7dd0e93a3b6673cf2dd2ce36ff987951aa03bd272595d"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/baseline_episode100000.mp4",
+    "source": "outputs/formal/seed2_demo/baseline_episode100000.mp4",
+    "bytes": 14048,
+    "sha256": "611548d97340552a3abd6f4cd46107488ad8e29302fcd3ee8ff66c44a35000d1"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/curriculum_episode100000.json",
+    "source": "outputs/formal/seed2_demo/curriculum_episode100000.json",
+    "bytes": 3273,
+    "sha256": "546205a2a2c6accdcf5814e6e68c27f9d0c91d21563bcf18ab3b1d1fc9247f08"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/curriculum_episode100000.mp4",
+    "source": "outputs/formal/seed2_demo/curriculum_episode100000.mp4",
+    "bytes": 5759,
+    "sha256": "b5fa78b6ca154817599c954172ef365d2d9e312d7b6c49d50c85bfe1c46b16f4"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/seed2_comparison.gif",
+    "source": "outputs/formal/seed2_demo/seed2_comparison.gif",
+    "bytes": 240375,
+    "sha256": "6d35efe1156f773ba653c7e11d42554a45da0b7b6fca8878dc0ccb9abf464634"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/seed2_comparison_preview.png",
+    "source": "outputs/formal/seed2_demo/seed2_comparison_preview.png",
+    "bytes": 17659,
+    "sha256": "93e128b7d959f9c1aefb2ca6ad552ad675a7f6591a1a8365a57a0342ffe7c739"
+  },
+  {
+    "path": "original_entropy000/analysis/seed2_demo/seed2_learning_curve.png",
+    "source": "outputs/formal/seed2_demo/seed2_learning_curve.png",
+    "bytes": 63010,
+    "sha256": "7a13b2da832bde6d3cdc94340d2a5dbd741d3983985346fe3c78a5f8383aaeda"
+  },
+  {
+    "path": "original_entropy000/analysis/summary.csv",
+    "source": "outputs/formal/summary.csv",
+    "bytes": 3261,
+    "sha256": "f6e7487ec609430ce17c222d9bb6707523b1755d2e25e831bdf2f679c003a1ae"
+  },
+  {
+    "path": "revised_entropy001/runs/analysis.log",
+    "source": "runs/retrain_entropy001/analysis.log",
+    "bytes": 55,
+    "sha256": "c7675a442f8c80e4def26f17f6c60ae738a4b331709ff3d70ac886a64f65975c"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/baseline/seed_0/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/final_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/final_episodes.csv",
+    "bytes": 14605,
+    "sha256": "2beaffad11c45279ded9cd8de89aa594edefa1552c989f64349b6c907e6b0ead"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/learning_curve.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/learning_curve.csv",
+    "bytes": 1778,
+    "sha256": "8ba60968a911efc9e3d0977c84e73bcea6bb9dd3038e13f03864695b009e6ac5"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/logs/progress.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/logs/progress.csv",
+    "bytes": 191770,
+    "sha256": "67b87a1996a754d14c63b2a6e5426918bc6d1d42bd24b9133b7182dc7ae70538"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/metadata.json",
+    "source": "runs/retrain_entropy001/baseline/seed_0/metadata.json",
+    "bytes": 4931,
+    "sha256": "5c8680ad70512521bb98f3fcc6164a8a789a72055e75396e65569606e9e80761"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/monitor/initial/0.monitor.csv",
+    "bytes": 349828,
+    "sha256": "c893a99a9eb12500bce91e656a18516f6643396870960a22a12c25cd14875bad"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/monitor/initial/1.monitor.csv",
+    "bytes": 347136,
+    "sha256": "ef4eef04c39cf83bcf6f71924da255e7f6714ea4f18f07bef51cc6c2c1ee1778"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/monitor/initial/2.monitor.csv",
+    "bytes": 348728,
+    "sha256": "879deb59d9be2a61897e9ea5bafd6a15b06fd109681512dfb40be9d9e3e98229"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/monitor/initial/3.monitor.csv",
+    "bytes": 350136,
+    "sha256": "cd1d8b9e9a36657e869d0245e1c794f13a8948b66173ed066ddd79b787abe098"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/training_metrics.json",
+    "source": "runs/retrain_entropy001/baseline/seed_0/training_metrics.json",
+    "bytes": 201,
+    "sha256": "4fde26aaf8955718e861d58dda57d7832e95868e66465ded4732e28cbc6d4cf7"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_0/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_0/validation_episodes.csv",
+    "bytes": 157072,
+    "sha256": "d30bd973bebebb7d08afbe51ac3cbc2684f2c13e5dfe5b47e8a21623172d9e48"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/baseline/seed_1/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/final_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/final_episodes.csv",
+    "bytes": 14512,
+    "sha256": "47ddd1f815980a453e53cde2f2edd31855498204457907568715567cd9932fdf"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/learning_curve.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/learning_curve.csv",
+    "bytes": 1819,
+    "sha256": "924ea76a6b3e2240b3b96367296300e4ed771f42e7c26327ef422d0ce8549d6b"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/logs/progress.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/logs/progress.csv",
+    "bytes": 192145,
+    "sha256": "87db4f34c27259866737eaf98a32f0175d056be4f1f4fad41148851bb5025785"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/metadata.json",
+    "source": "runs/retrain_entropy001/baseline/seed_1/metadata.json",
+    "bytes": 4931,
+    "sha256": "610e43ff12367d258f076e365f43f7741d53d1056746bb6003715f7b52fa7e76"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/monitor/initial/0.monitor.csv",
+    "bytes": 376244,
+    "sha256": "88411231c89b6dd4782efbc9fb2ed263af1914787e0c1b8650a2f07658de0752"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/monitor/initial/1.monitor.csv",
+    "bytes": 375108,
+    "sha256": "1897a0cff9e4bfd60cf2da82773f571f6f0ab2216ef687b2787f11290f1d9180"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/monitor/initial/2.monitor.csv",
+    "bytes": 377647,
+    "sha256": "1fdf4d392ba43f54cff080c7cc791b37400e64322427a5f4c39bd755dad9f04c"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/monitor/initial/3.monitor.csv",
+    "bytes": 376352,
+    "sha256": "30df8751d9d493a8c131e8633b09681d4a68eacf0f6d7f523acc2c96f7ebbb48"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/training_metrics.json",
+    "source": "runs/retrain_entropy001/baseline/seed_1/training_metrics.json",
+    "bytes": 205,
+    "sha256": "943e692bc2fe8437badc9d7397cd238e1f47059c8ddc3cbca506f9aef44c5565"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_1/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_1/validation_episodes.csv",
+    "bytes": 157147,
+    "sha256": "4d10b2adfd85d955fe00fe389d322f82273d0e0fb88fb3ccff1446feb03cb3f7"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/baseline/seed_2/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/final_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/final_episodes.csv",
+    "bytes": 14538,
+    "sha256": "6a02b2629ae96abb1fecbaf496d42d72b437de7439d659edb7938b42a5344381"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/learning_curve.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/learning_curve.csv",
+    "bytes": 1832,
+    "sha256": "f01f41111afafc8888ea984a4e77ab4d22eb07e9ba9dfe7f4f6e7dd343efb47b"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/logs/progress.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/logs/progress.csv",
+    "bytes": 191464,
+    "sha256": "2df33f93e5c0c62068dc50f1dbc0d872de295d43a3be804933ae3804e64762d1"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/metadata.json",
+    "source": "runs/retrain_entropy001/baseline/seed_2/metadata.json",
+    "bytes": 4931,
+    "sha256": "45f1da2364654b1eb344b9e59d5481c9d97306208381bd651a32589d9d16eafc"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/monitor/initial/0.monitor.csv",
+    "bytes": 325960,
+    "sha256": "a27ef929c2043297af6a8df01a1d67e6d48982ce03b4d3f3cba83daba93a76cd"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/monitor/initial/1.monitor.csv",
+    "bytes": 329502,
+    "sha256": "acc047c5c72a7073d6c6d6480da9a17876301c441249cafac69615b0a7d50e6d"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/monitor/initial/2.monitor.csv",
+    "bytes": 327623,
+    "sha256": "022d3b159868abef079baf4328d82ccd009ca840458a431d504b2246e9a451a6"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/monitor/initial/3.monitor.csv",
+    "bytes": 328459,
+    "sha256": "eb68fd26e4c6cd65b192b5fddcefbbb3c53b19a3a0cbd130e7bf16081246c0a2"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/training_metrics.json",
+    "source": "runs/retrain_entropy001/baseline/seed_2/training_metrics.json",
+    "bytes": 203,
+    "sha256": "e9fd6ec5707863e82ce4c514c43fd0b34648e6e0fd57358241ac903ac3317c95"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline/seed_2/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/baseline/seed_2/validation_episodes.csv",
+    "bytes": 156966,
+    "sha256": "fbfecf597589b0429ab4a2e70fff381767ba3485d729b26b7710fc5c6c5a1a44"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline_seed_0.log",
+    "source": "runs/retrain_entropy001/baseline_seed_0.log",
+    "bytes": 1511,
+    "sha256": "b93228e13d76cac01bf03cc20e44f35f6c15f1efef417b3e3f79ab66e5e16e1f"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline_seed_1.log",
+    "source": "runs/retrain_entropy001/baseline_seed_1.log",
+    "bytes": 1511,
+    "sha256": "fef21756ee2794bfb5e17d7047732c11c1803494ff0e2515698a6bbe38f40838"
+  },
+  {
+    "path": "revised_entropy001/runs/baseline_seed_2.log",
+    "source": "runs/retrain_entropy001/baseline_seed_2.log",
+    "bytes": 1511,
+    "sha256": "db5eee5159b8e62479a824f15869f45e629c04fbc838669e085bb0810be3fb54"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/final_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/final_episodes.csv",
+    "bytes": 15034,
+    "sha256": "2f07fd4ad0a132afa6e6ccbcf110d0da833080b23b298fe8379fdefb7284df0e"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/learning_curve.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/learning_curve.csv",
+    "bytes": 1868,
+    "sha256": "0d3793f69902cd29752182ea41386feffa27e937989bf4a4a41b405347f1890b"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/logs/progress.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/logs/progress.csv",
+    "bytes": 192114,
+    "sha256": "3282a5f6823ea2a1675bb0f630394256730bc4960d9c0814878fa22526863fb2"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/metadata.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/metadata.json",
+    "bytes": 4933,
+    "sha256": "df95e4df6d65be669681d9066c15dc0696d8ae5a60103d7a67b5eb80f11301fb"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/initial/0.monitor.csv",
+    "bytes": 61119,
+    "sha256": "2b4e66e9865245d61e446dc5deaf068b75b7e3b68e78ef65c2014a98b3226bc3"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/initial/1.monitor.csv",
+    "bytes": 60930,
+    "sha256": "f26d0757e661e4ab489cf7570eecdc85c0ee4e1be0a4bbe9f3fcfc46cb698dbf"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/initial/2.monitor.csv",
+    "bytes": 60751,
+    "sha256": "7363c7d0b70365695b9280634209c63a37ff4dc3fe22e616772224911eaa3feb"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/initial/3.monitor.csv",
+    "bytes": 60144,
+    "sha256": "22c69ed373ff66bd5a1b3c011d796c0653422e73e6a6ab4769da0085679ecdef"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/target/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/target/0.monitor.csv",
+    "bytes": 316522,
+    "sha256": "095fa2913e197997ebdd81a7b7c78ebd2b0ff7779e894e3dcb5f942fddabab1d"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/target/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/target/1.monitor.csv",
+    "bytes": 315479,
+    "sha256": "9ac5f930baf60bff7e60e739a70bc67fe80ab26bd92ad633b253bae999f2ca07"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/target/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/target/2.monitor.csv",
+    "bytes": 313327,
+    "sha256": "3b8a7cabe63302e62eaf5653d31ebc6ce97fecaa282fbbbe5aae401137f141c9"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/monitor/target/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/monitor/target/3.monitor.csv",
+    "bytes": 314269,
+    "sha256": "15350ddb1d31aeba157d7d85697ca8cd2f105abf538e5a9dfe076d705a51b7e6"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/training_metrics.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/training_metrics.json",
+    "bytes": 203,
+    "sha256": "aad7388c6aecc53422742092ecd78c6527ec4347e03b162590e23b0bfcc56219"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_0/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_0/validation_episodes.csv",
+    "bytes": 161291,
+    "sha256": "04f271ba6025dababf252bdd2e34113ee45c84df159bb4df641f692766885064"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/final_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/final_episodes.csv",
+    "bytes": 15014,
+    "sha256": "8492ee86d6b1c3437bbbb4d6454a45121c138fbdaf9d526f57bb10c9624a647e"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/learning_curve.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/learning_curve.csv",
+    "bytes": 1899,
+    "sha256": "b2de8db191aba30c55203ff336d679a825164e8795922dd7e999735e1da81fbf"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/logs/progress.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/logs/progress.csv",
+    "bytes": 191905,
+    "sha256": "bf694823bb8c74e2111d4d044da6379bd913370ae7c91426c135a204c182d4a7"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/metadata.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/metadata.json",
+    "bytes": 4933,
+    "sha256": "d941bc13b9e5607d1f67c940b616a5db4196c99918fa518398bae617519ff8fa"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/initial/0.monitor.csv",
+    "bytes": 78842,
+    "sha256": "a95a25bffa9fb928e6a6707bd1903e91b4f0f1f896ce6f0f8ec2e82fd86c51bb"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/initial/1.monitor.csv",
+    "bytes": 79385,
+    "sha256": "37999cc707991318511346bdf6887df73021a22ad34d908454100dbe564b11fb"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/initial/2.monitor.csv",
+    "bytes": 79722,
+    "sha256": "9e027e55fb6662ba53cf95a53612b9125b3c80162049cd1d73f74216670f5cda"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/initial/3.monitor.csv",
+    "bytes": 79869,
+    "sha256": "674286f95f3d50b2c1baa8eac6f56efb1f48529f350d60147290bcbc411c1e71"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/target/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/target/0.monitor.csv",
+    "bytes": 317666,
+    "sha256": "4c4ef724cf77a12f363c2260ffa692bfd6530ef1ffdce742887a12671e9c47dd"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/target/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/target/1.monitor.csv",
+    "bytes": 316264,
+    "sha256": "63b7e997de331d9affbda4fcf3684768652a965e44d95c142ec3f4dd4dfa6704"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/target/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/target/2.monitor.csv",
+    "bytes": 317609,
+    "sha256": "c963b2bd965e2d8dd3f00868af9b6c8a27f9f803e54fc5f05345a6dfeac5fa98"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/monitor/target/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/monitor/target/3.monitor.csv",
+    "bytes": 316927,
+    "sha256": "6f7e5c65e201ef92082cd15f71e8489ab1287f622f81f59dc518b915d2bb0777"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/training_metrics.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/training_metrics.json",
+    "bytes": 201,
+    "sha256": "a754956aa61147be5ea74f7fac4b2451fcd715e3439f9e998a4734322866cada"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_1/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_1/validation_episodes.csv",
+    "bytes": 161267,
+    "sha256": "7cdbf37508104aca67298b5f58f4aa5f6f3424b925eb3ab2c9d7fc85a05099f1"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/environment.freeze.txt",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/environment.freeze.txt",
+    "bytes": 526,
+    "sha256": "6477a09508b160b11222cc06765fc6ca66fcc2c6225ba839274702851740ed0c"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/final_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/final_episodes.csv",
+    "bytes": 14932,
+    "sha256": "e27997d729cafccc8cac219a71436f2c4d6681610e9a2bd2796b042a138d026d"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/learning_curve.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/learning_curve.csv",
+    "bytes": 1866,
+    "sha256": "50b62baab195153bfa8a93aceb0fd45dd693fca15282d64c5840eb5e8753feee"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/logs/progress.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/logs/progress.csv",
+    "bytes": 192063,
+    "sha256": "dd49dfadcce30aecdc2d5349bbc8e2c5282ebde512e19431711785481de420c4"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/metadata.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/metadata.json",
+    "bytes": 4933,
+    "sha256": "ab4459c64a4de9f3d327fa7b6f5e4d4331e81e6fdf36c8d320bf95cd6ed8fdcb"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/initial/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/initial/0.monitor.csv",
+    "bytes": 73481,
+    "sha256": "eb0699b2e5a1ae8bd550ac5bc40df13be042cc1d31087fd1ad19b348bb46ce77"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/initial/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/initial/1.monitor.csv",
+    "bytes": 72877,
+    "sha256": "6f99cffe8e4edfbe46163cd7a38fe8aba0ffa8e360e68d540118253905a2804e"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/initial/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/initial/2.monitor.csv",
+    "bytes": 73457,
+    "sha256": "bdd72f2c4d5f6f9a1eb38793fc7e07425c1d90c10e46e855d2c98be0d71ce23d"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/initial/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/initial/3.monitor.csv",
+    "bytes": 73047,
+    "sha256": "878354793d0ed535399f6dbe7c497c7eaaa81cea2b2bae64f4c9bcb19b329894"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/target/0.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/target/0.monitor.csv",
+    "bytes": 311770,
+    "sha256": "bcc7537022d34d6434f36c018dd255ccb372e105b63a3999fb83d704de06214d"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/target/1.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/target/1.monitor.csv",
+    "bytes": 311359,
+    "sha256": "1fc8a16b75573a025e5e170dcc3114bd8ba044cc5f49e20a9be2ae5df3ab3768"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/target/2.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/target/2.monitor.csv",
+    "bytes": 312329,
+    "sha256": "b1b830424b972ee7e5be2b41a5fbc7f5ac77e3aeb8a386711b3ebe8216c847d0"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/monitor/target/3.monitor.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/monitor/target/3.monitor.csv",
+    "bytes": 312548,
+    "sha256": "b01c96b0fdb3a771fa6ce09271874e8aa06cbbece06d948bb43193efb06208dd"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/training_metrics.json",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/training_metrics.json",
+    "bytes": 204,
+    "sha256": "99f465a042358f26f48b5a70948f6439cbdb9b983adc49e7cfe484a5fad8309e"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum/seed_2/validation_episodes.csv",
+    "source": "runs/retrain_entropy001/curriculum/seed_2/validation_episodes.csv",
+    "bytes": 161323,
+    "sha256": "6885d8874bedd7e0c83294cc134b4e507a6742b99b63921d6cc3ea4676eca425"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum_seed_0.log",
+    "source": "runs/retrain_entropy001/curriculum_seed_0.log",
+    "bytes": 1555,
+    "sha256": "6134afd9c3d6241c767642895895c4343a6fa3ea1efe7f0915277748f10bf830"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum_seed_1.log",
+    "source": "runs/retrain_entropy001/curriculum_seed_1.log",
+    "bytes": 1555,
+    "sha256": "384132cc698ba77dda0f73376c3afaab3c867fc52c7ab47deadeb06893b6fd97"
+  },
+  {
+    "path": "revised_entropy001/runs/curriculum_seed_2.log",
+    "source": "runs/retrain_entropy001/curriculum_seed_2.log",
+    "bytes": 1555,
+    "sha256": "7f78d1781fd555bc45ea61404859178ed1449e218846f5b71c85395df6e41936"
+  },
+  {
+    "path": "revised_entropy001/runs/status.json",
+    "source": "runs/retrain_entropy001/status.json",
+    "bytes": 849,
+    "sha256": "9ffd28a1b4bf443c678940bae9b5ca10deaa22f96cd05c9dea9c456302092582"
+  },
+  {
+    "path": "revised_entropy001/analysis/analysis_notes.json",
+    "source": "outputs/retrain_entropy001/analysis_notes.json",
+    "bytes": 581,
+    "sha256": "84284f9538e7cc9c2a57251822d9690bebc5b9f0b9b177d8ea98aaab79e50be3"
+  },
+  {
+    "path": "revised_entropy001/analysis/final_success.png",
+    "source": "outputs/retrain_entropy001/final_success.png",
+    "bytes": 43861,
+    "sha256": "6b0dcb68dfe9ba61e846d403a474af74f2fafcd74c8216f7bbdfc76c93123ad3"
+  },
+  {
+    "path": "revised_entropy001/analysis/learning_curves.png",
+    "source": "outputs/retrain_entropy001/learning_curves.png",
+    "bytes": 219359,
+    "sha256": "dff13cd2dde3cb09acfa1abe248b47bca9460e57d0882ece4503590abdf854ea"
+  },
+  {
+    "path": "revised_entropy001/analysis/paired_comparison.csv",
+    "source": "outputs/retrain_entropy001/paired_comparison.csv",
+    "bytes": 698,
+    "sha256": "12b1582523b924931b2468cf34cb6fb21c5f8881232eeaff048bd7b817dda16d"
+  },
+  {
+    "path": "revised_entropy001/analysis/per_seed_summary.csv",
+    "source": "outputs/retrain_entropy001/per_seed_summary.csv",
+    "bytes": 1781,
+    "sha256": "729fe1841d1716fd3d5bd0451f3186f8ae7809247608b2f53d6ceeb5068fa43f"
+  },
+  {
+    "path": "revised_entropy001/analysis/summary.csv",
+    "source": "outputs/retrain_entropy001/summary.csv",
+    "bytes": 3378,
+    "sha256": "12ff77a72dca91dd3fda3babf3d9c5af821211f6ce3301aeabbb03869929a471"
+  },
+  {
+    "path": "diagnostics/seed2_check/REPORT.md",
+    "source": "outputs/diagnostics/seed2_check/REPORT.md",
+    "bytes": 3967,
+    "sha256": "ccf19f86d8a18ab91affa8e29119125919a6874c0a69a372ea4033584582d9de"
+  },
+  {
+    "path": "diagnostics/seed2_check/audit.json",
+    "source": "outputs/diagnostics/seed2_check/audit.json",
+    "bytes": 4644,
+    "sha256": "4b3bd3bffbe9db68f031cdb4b2eabcd36c1e70e0abc719a39fb87fd6e71a19c5"
+  },
+  {
+    "path": "diagnostics/seed2_check/deterministic_reproduction.json",
+    "source": "outputs/diagnostics/seed2_check/deterministic_reproduction.json",
+    "bytes": 511,
+    "sha256": "a45b66716ca77f8803551742a3cccee170164df4fa88cad75d52373f9702eb20"
+  },
+  {
+    "path": "diagnostics/seed2_check/episode_results.csv",
+    "source": "outputs/diagnostics/seed2_check/episode_results.csv",
+    "bytes": 137701,
+    "sha256": "6fadfd5b74798e1ed7fda9d9a18cec39e68ad77156917f1e24d4c03004fca8ed"
+  },
+  {
+    "path": "diagnostics/seed2_check/initialization_check.json",
+    "source": "outputs/diagnostics/seed2_check/initialization_check.json",
+    "bytes": 275,
+    "sha256": "f733de3a691f6a63ac2e8074bc830784ce05e2bf9aba1fb4da7428591d8db197"
+  },
+  {
+    "path": "diagnostics/seed2_check/installed_env_step.txt",
+    "source": "outputs/diagnostics/seed2_check/installed_env_step.txt",
+    "bytes": 2268,
+    "sha256": "1d25a6c5945ac0c9f3499aed0bb9135ca4d5b4c44a6aa1759e8bd834539191ea"
+  },
+  {
+    "path": "diagnostics/seed2_check/model_checks.json",
+    "source": "outputs/diagnostics/seed2_check/model_checks.json",
+    "bytes": 1475,
+    "sha256": "3769c39bae1c19f9516947b3a815b5fae9dede705a3fa4acb88e36505845e701"
+  },
+  {
+    "path": "diagnostics/seed2_check/summary.csv",
+    "source": "outputs/diagnostics/seed2_check/summary.csv",
+    "bytes": 3002,
+    "sha256": "cbe1b4f2e250f80e70c5a5901d3096a91a0920c12de9cc5ddb05042f423742b0"
+  },
+  {
+    "path": "diagnostics/seed2_check/training_episode_counts.json",
+    "source": "outputs/diagnostics/seed2_check/training_episode_counts.json",
+    "bytes": 572,
+    "sha256": "777eb02999144df5add03402782ad8d61639434b840586341903799fe5f29644"
+  },
+  {
+    "path": "diagnostics/seed2_check/weight_update_check.json",
+    "source": "outputs/diagnostics/seed2_check/weight_update_check.json",
+    "bytes": 260,
+    "sha256": "9c07463147cd841376743e47a64b49a1826781f0ea84562a681d36b8d00adbc1"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "method": "baseline",
+    "completed_training_episodes": 2777,
+    "successful_training_episodes": 5,
+    "earliest_success_wall_seconds_within_phase": 5.893148,
+    "note": "Monitor time resets at curriculum phase boundary; not comparable global first-success time."
+  },
+  {
+    "method": "curriculum",
+    "completed_training_episodes": 72868,
+    "successful_training_episodes": 72711,
+    "earliest_success_wall_seconds_within_phase": 0.006924,
+    "note": "Monitor time resets at curriculum phase boundary; not comparable global first-success time."
+  }
+]

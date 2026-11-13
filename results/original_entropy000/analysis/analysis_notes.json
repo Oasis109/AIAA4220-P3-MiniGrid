@@ -1,0 +1,19 @@
+{
+  "kind": "formal",
+  "complete_seed_coverage": true,
+  "coverage": {
+    "baseline": [
+      0,
+      1,
+      2
+    ],
+    "curriculum": [
+      0,
+      1,
+      2
+    ]
+  },
+  "uncertainty": "Bootstrap over independent training seeds; paired bootstrap for method differences. With only 3 seeds, intervals are descriptive and unstable. No interval for n=1.",
+  "auc": "Trapezoidal validation-success AUC / total training steps; includes initial step 0.",
+  "first_80_percent": "See per_seed_summary.csv; null means threshold not reached; resolution is evaluation interval."
+}

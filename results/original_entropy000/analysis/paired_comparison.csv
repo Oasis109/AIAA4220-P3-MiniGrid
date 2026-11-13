@@ -1,0 +1,7 @@
+env_id,metric,n_pairs,curriculum_minus_baseline,bootstrap95_low,bootstrap95_high
+MiniGrid-DoorKey-6x6-v0,success_rate,3,0.29,-0.10999999999999999,1.0
+MiniGrid-DoorKey-6x6-v0,mean_return,3,0.28069999999999995,-0.10652499999999998,0.9679749999999997
+MiniGrid-DoorKey-6x6-v0,normalized_training_auc,3,0.30333333333333334,0.03775000000000006,0.8175
+MiniGrid-DoorKey-8x8-v0,success_rate,3,0.18000000000000002,-0.040000000000000036,0.6
+MiniGrid-DoorKey-8x8-v0,mean_return,3,0.17576249999999993,-0.03929687500000012,0.585290625
+MiniGrid-DoorKey-8x8-v0,normalized_training_auc,3,0.30333333333333334,0.03775000000000006,0.8175

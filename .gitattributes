@@ -1,0 +1,3 @@
+# Preserve archived experimental files byte-for-byte (see SHA256 manifest).
+results/** -text
+results/**/*.csv whitespace=cr-at-eol

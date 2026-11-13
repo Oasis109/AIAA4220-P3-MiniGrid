@@ -1,0 +1,7 @@
+{
+  "changed_parameter_tensors": 36,
+  "total_tensors": 36,
+  "all_parameters_finite": true,
+  "ppo_update_counter": 10000,
+  "interpretation": "Weights changed and stayed finite; does not prove successful task learning or exclude all optimization defects."
+}

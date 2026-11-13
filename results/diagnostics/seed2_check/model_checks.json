@@ -1,0 +1,56 @@
+[
+  {
+    "method": "baseline",
+    "model_sha256": "d7d6e91aba1c2213f68127a02f9b8e297d15affa08ae981f364c2af8912f6926",
+    "checkpoint_sha256": "548e4b796d568fa63e7fb08d1a847f6708dd21bef19ccf8a616819c2bb917b23",
+    "weights_equal_to_last_checkpoint": true,
+    "loaded_steps": 1000000,
+    "seed": 2,
+    "n_envs": 4,
+    "n_steps": 250,
+    "batch_size": 250,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "ent_coef": 0.0,
+    "observation_shape": [
+      3,
+      7,
+      7
+    ],
+    "n_actions": 7,
+    "normalize_images": false,
+    "policy_class": "ActorCriticCnnPolicy",
+    "extractor": "MinigridFeaturesExtractor",
+    "features_dim": 128,
+    "n_updates": 10000,
+    "parameter_count": 167096
+  },
+  {
+    "method": "curriculum",
+    "model_sha256": "dd8aa240debcd7d2dea5f5a5b836f8932c9c30d4f04665f1ad5740ac3622c117",
+    "checkpoint_sha256": "dd8aa240debcd7d2dea5f5a5b836f8932c9c30d4f04665f1ad5740ac3622c117",
+    "weights_equal_to_last_checkpoint": true,
+    "loaded_steps": 1000000,
+    "seed": 2,
+    "n_envs": 4,
+    "n_steps": 250,
+    "batch_size": 250,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "ent_coef": 0.0,
+    "observation_shape": [
+      3,
+      7,
+      7
+    ],
+    "n_actions": 7,
+    "normalize_images": false,
+    "policy_class": "ActorCriticCnnPolicy",
+    "extractor": "MinigridFeaturesExtractor",
+    "features_dim": 128,
+    "n_updates": 10000,
+    "parameter_count": 167096
+  }
+]

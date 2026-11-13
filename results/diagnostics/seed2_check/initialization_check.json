@@ -1,0 +1,6 @@
+{
+  "seed": 2,
+  "all_policy_tensors_identical": true,
+  "tensor_count": 36,
+  "note": "Reconstructed untrained policies with recorded configuration. Original step-0 models were not saved; this is a reconstruction check, not direct observation of original initialization."
+}

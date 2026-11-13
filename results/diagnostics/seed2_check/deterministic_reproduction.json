@@ -1,0 +1,26 @@
+[
+  {
+    "method": "baseline",
+    "env_id": "MiniGrid-DoorKey-6x6-v0",
+    "n_episodes": 100,
+    "mismatched_seeds": []
+  },
+  {
+    "method": "baseline",
+    "env_id": "MiniGrid-DoorKey-8x8-v0",
+    "n_episodes": 100,
+    "mismatched_seeds": []
+  },
+  {
+    "method": "curriculum",
+    "env_id": "MiniGrid-DoorKey-6x6-v0",
+    "n_episodes": 100,
+    "mismatched_seeds": []
+  },
+  {
+    "method": "curriculum",
+    "env_id": "MiniGrid-DoorKey-8x8-v0",
+    "n_episodes": 100,
+    "mismatched_seeds": []
+  }
+]
