@@ -1,0 +1,32 @@
+[
+  "original_entropy000: six runs, 1200 test episodes, 12600 validation episodes, configs, switch labels, AUC and threshold verified",
+  "revised_entropy001: six runs, 1200 test episodes, 12600 validation episodes, configs, switch labels, AUC and threshold verified",
+  {
+    "manifest_files": 195,
+    "byte_hash_mismatches": [],
+    "note": "Git CRLF conversion can change text byte hashes; investigate mismatches before alleging data changes"
+  },
+  {
+    "trajectory": "baseline_episode100000.json",
+    "success": false,
+    "steps": 360,
+    "actions": {
+      "0": 1,
+      "6": 359
+    },
+    "positions": 1
+  },
+  {
+    "trajectory": "curriculum_episode100000.json",
+    "success": true,
+    "steps": 14,
+    "actions": {
+      "0": 1,
+      "2": 9,
+      "3": 1,
+      "1": 2,
+      "5": 1
+    },
+    "positions": 10
+  }
+]
