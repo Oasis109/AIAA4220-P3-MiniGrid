@@ -43,6 +43,20 @@ def build_vec(env_id, config, seed, monitor_dir):
     return env
 
 def run(config, method, seed, output, device):
+    if method == "interleaved" and any(config[k] % (4 * config["eval_interval"])
+            for k in ("total_steps", "curriculum_steps")):
+        raise ValueError("Each of the four cycles must align with evaluation boundaries")
+    late_switches = {}
+    if method == "interleaved_late":
+        easy, hard = config["curriculum_steps"], config["total_steps"] - config["curriculum_steps"]
+        if easy % (4 * config["eval_interval"]) or hard % (8 * config["eval_interval"]):
+            raise ValueError("Late schedule must align with evaluation boundaries")
+        boundary = 0
+        for weight in (1, 1, 2, 4):
+            late_switches[boundary] = "MiniGrid-DoorKey-5x5-v0"
+            boundary += easy // 4
+            late_switches[boundary] = "MiniGrid-DoorKey-6x6-v0"
+            boundary += weight * (hard // 8)
     directory = Path(output) / method / f"seed_{seed}"
     directory.parent.mkdir(parents=True, exist_ok=True)
     directory.mkdir()  # refuse overwrite, including unfinished runs
@@ -69,7 +83,7 @@ def run(config, method, seed, output, device):
     env = None
     start = time.perf_counter()
     try:
-        env_id = "MiniGrid-DoorKey-5x5-v0" if method == "curriculum" else "MiniGrid-DoorKey-6x6-v0"
+        env_id = "MiniGrid-DoorKey-5x5-v0" if method in ("curriculum", "interleaved", "interleaved_late") else "MiniGrid-DoorKey-6x6-v0"
         env = build_vec(env_id, config, seed, directory / "monitor" / "initial")
         model = PPO("CnnPolicy", env, seed=seed, device=device, verbose=0,
             policy_kwargs=dict(features_extractor_class=MinigridFeaturesExtractor,
@@ -97,11 +111,20 @@ def run(config, method, seed, output, device):
             write_csv(directory / "learning_curve.csv", learning)
             write_csv(directory / "validation_episodes.csv", raw)
             print(f"{method} seed={seed} step={step} success={row['success_rate']:.3f}", flush=True)
+            next_env = late_switches.get(step, env_id)
             if method == "curriculum" and step == config["curriculum_steps"]:
+                next_env = "MiniGrid-DoorKey-6x6-v0"
+            if method == "interleaved" and step < config["total_steps"]:
+                cycle = config["total_steps"] // 4
+                easy = step % cycle < config["curriculum_steps"] // 4
+                next_env = f"MiniGrid-DoorKey-{5 if easy else 6}x{5 if easy else 6}-v0"
+            if next_env != env_id:
                 old_env = env
-                env_id = "MiniGrid-DoorKey-6x6-v0"
-                env = build_vec(env_id, config, seed, directory / "monitor" / "target")
-                model.set_env(env)  # keep policy AND optimizer; reset stale observations
+                env_id = next_env
+                phase_seed = seed if method == "curriculum" else seed + step
+                phase_dir = "target" if method == "curriculum" else f"step_{step}"
+                env = build_vec(env_id, config, phase_seed, directory / "monitor" / phase_dir)
+                model.set_env(env)
                 old_env.close()
         model.save(directory / "final_model.zip")
         final_rows = []
@@ -132,7 +155,7 @@ def run(config, method, seed, output, device):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="configs/formal.json")
-    parser.add_argument("--method", choices=["baseline", "curriculum", "both"], default="both")
+    parser.add_argument("--method", choices=["baseline", "curriculum", "interleaved", "interleaved_late", "both"], default="both")
     parser.add_argument("--seed", type=int, help="Override configured seeds with one seed")
     parser.add_argument("--output", default="runs/formal")
     parser.add_argument("--device", default="cpu", choices=["cpu", "cuda", "mps", "auto"])
