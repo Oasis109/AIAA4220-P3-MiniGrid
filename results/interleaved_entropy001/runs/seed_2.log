@@ -1,0 +1,25 @@
+Matplotlib is building the font cache; this may take a moment.
+WARNING: The directory '/Users/liuweihao/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+interleaved seed=2 step=0 success=0.000
+/Users/liuweihao/Library/CloudStorage/OneDrive-HKUST(Guangzhou)/AIAA/4220embodied/P3/minigrid_project/.venv/lib/python3.12/site-packages/stable_baselines3/common/save_util.py:284: UserWarning: Path 'runs/interleaved_entropy001/interleaved/seed_2/checkpoints' does not exist. Will create it.
+  warnings.warn(f"Path '{path.parent}' does not exist. Will create it.")
+interleaved seed=2 step=50000 success=0.550
+interleaved seed=2 step=100000 success=0.730
+interleaved seed=2 step=150000 success=0.910
+interleaved seed=2 step=200000 success=0.970
+interleaved seed=2 step=250000 success=0.970
+interleaved seed=2 step=300000 success=0.820
+interleaved seed=2 step=350000 success=0.980
+interleaved seed=2 step=400000 success=0.960
+interleaved seed=2 step=450000 success=0.950
+interleaved seed=2 step=500000 success=0.940
+interleaved seed=2 step=550000 success=0.990
+interleaved seed=2 step=600000 success=0.950
+interleaved seed=2 step=650000 success=0.970
+interleaved seed=2 step=700000 success=0.800
+interleaved seed=2 step=750000 success=0.960
+interleaved seed=2 step=800000 success=1.000
+interleaved seed=2 step=850000 success=0.940
+interleaved seed=2 step=900000 success=0.960
+interleaved seed=2 step=950000 success=0.930
+interleaved seed=2 step=1000000 success=1.000

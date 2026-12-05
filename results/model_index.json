@@ -1,0 +1,2270 @@
+[
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "1f05576fc008126bf16ad5d5c2e0d8d3800a4645a63882ca701b685de74718da"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "24ca412517c9ed475927287d674176ab1bcb2eb889d7fdc6d5dbffa2c08e3f36"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "008c1f9d18a578db916cc8458398cc6291c0e22f944e17eb51dd9178eb5dc8fe"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "265e90da7170e9098361df41dfc129b47d018c44548c4bc791d410497eb2644a"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "522fbe0117e58d0cd8516e4c9b1188f25502f249b7f7c6fe8ca143fbe0c95865"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "7f908f27d0336fe913a18684386236ac333e650fbe8d0fe993e5cbdfafe51199"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "17dd1bbc2fe1f8ea7949fbbb99ad020332c7101aa685cc805d40d454e6f7acb8"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "59b68c994107f0cd64f9633f54895af7b9ee8a1f9eaf9d3ad42419d1ea22101c"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "17feed43813ecc3e5f2ff0fdbc006f05be90a4503418c8bcf71547badc9a4f66"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "37b3305223109889642bcafcf77f3bef5240781e1a22d630dbb16ec5499e3f59"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "eff0b2d68b57e2199192d06dada85e2045b32b48e03edaa54da043c56bd2042a"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "2b3c64c40ea264ba9e78400b178474139e0f8d0c2bbb5c93fdccbe820acf3c3a"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "0ff8d737da220917d6fcba5cc1990a2ceb5c89d7f8329a95957f085d81caf7a4"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "ed225ab10d2150ce206f1784e684cc2fa30276b56f4b821a8b6df1eba0b7d082"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "e1ed1212b59b1b98d7dde57df89a8054faf0a4ca8e27ef49e94879afeff0f27e"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "a2fff858e6ba0c6ede31c20926eddf18c356cf0e69e731b5d0815750d6c1fc1c"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "b6aef268f81c97808921efa36a2e8b3f14ba7086485ad554303e2671379b270e"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "faa80e920b083deea7cc7b40a479a03186a07ad194055863dd55558b2293c1bf"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "0b398a3e6a639f1c39f14db70147e8fbc5cf580eacf9e65d72becae62df00cd4"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "474c396eb42fd0c1164944e558266d944e5085bde5557122661832063c474716"
+  },
+  {
+    "path": "runs/formal/baseline/seed_0/final_model.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "24ca412517c9ed475927287d674176ab1bcb2eb889d7fdc6d5dbffa2c08e3f36"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "5ce3ae194329f7234c93aca40d6b9240bf18101745bbe4976835f4d5f0ccfd1b"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "ab33f1138ce83516bdb686bc2bcb95fc3980e860d6a87b2df114066218f9bfe8"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "8ab6c2f9144948d54b09c9e87137c6f7f7456f86423cb5f2e083e202644a79ac"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "3384ac9d999a097b77fc8ea080a3b5825ecac68c80d66979c42536b0fad323c2"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "d73400dd80c8659fbd23c3a7a0ecbf56ce2bd0a10f63dfb38377ef2b8c7c1b61"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "9bdbd357e5334578e511ecf288a99a40d960e3a6195e3b7c77f1861edc18a085"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "82abcf4f8be090ba05eda6e5fd531ec257801747b350039ebfb7111af3f3bd40"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "71681cbd5c215e1859b1ea57c29235ab52a246f2fbcc4be5ed0fed674984b49b"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "e881b081d2e285ba4f4345374139113da14725fe4c888e447de17380804aab9e"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "688050deecc6515e76b1e1edc51df976e983dfc7ec958997350d06f83395d0be"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "99223c353a0c221a45316e75af1b29eb36b67a5672ab85158d5843e50adfb54d"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "537d77eb4cce8df3ec12939ef44f7e18bd80f61e00e8ffd67148343432a5b3d1"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "af949c18b701f655bba2f9a205c36eab3e5906d5fb03c384fdf9b2119e4d6f33"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "e76e36949891a9a70360b66a8814fa48c6307f4006fe4db54aaae95c5d045a30"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "53430d8290eab05029e5757aea689fc29c782ecc01a21c5d2973401c576fbdd6"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "a369dde481a18a56ae92e5a8ad14fd4284aaf37186f98c92159ed5de6edac6ce"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "6ea62e5cb1953b91d9b9bedf884af4ec4725bd4a90ca80d420be400181165da3"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "b34bc55601f18abe07bfbadd9349cba51ef85af47a82c5ee667246952443fe72"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "dcbf4dfdc81b0afef106ccccd7f34d8e5b49819804f8043e071b0ba23f9ad722"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "75269504843e73463061458b3f66864d551c148f0cf69b2c7e1591745e1f6a9e"
+  },
+  {
+    "path": "runs/formal/baseline/seed_1/final_model.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "ab33f1138ce83516bdb686bc2bcb95fc3980e860d6a87b2df114066218f9bfe8"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "2bb73abeed45ada68b53a8e154f4a6b30dc46efccd104589bcf86acf8f2a2137"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "548e4b796d568fa63e7fb08d1a847f6708dd21bef19ccf8a616819c2bb917b23"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "6bd720066ef23b29570c83de14fb6f23d0a9855304e371d938c1fc960bc585f6"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "75c0529783c8fac0996012319303793c73f0c266dd45f32d2ba0c5f4a34efb05"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "bcf142455eb74360d71bbed7ec66433a9dd8deb139a3b554c7a9097aeb245da0"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "6d1bce705b8796b1b3cc0e4c97630e21e1d2a90c6ed24aa0861326b7a0bd81e7"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "8ed9730abae29421f9761f4daea09629a8e6d76390107b17e33ded899c635fd8"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "ac5e26c719d59e9aecf79ff94fa255d3301d49900bf98f1d42020061ea621c07"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "2c25d3cda94a3d672d15008205d86301b8d659ab29943c1a118571643f2ed35b"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "b1996de83d6b925d9be556b10bd56e7c31e3bfc3e8e985d419542c450d4a211e"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "2946704130485c88b0e4a5ff8bb08afb078c77074b5549c6977cedcf5a777903"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "ff69885bba864c4ce78e3c781041a0444ed5fe83c3f515ef09d32ce4f91bb739"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "33887ac5e91314aad315b4653fd12225a2ea76f767253d78c1d54762d8f776e2"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "b443034814a154f1e35935e21f9d8fad6704338e7dc7fc93e00fe675846d6c31"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "dc4a6fe4492d69c0c235d4fa3bac5836c8bc9299dc79477b0cf9819c55f05830"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "4bdca6ea06db4be4abcb502716bb64499db80bf6b27a24224c3733c13a8d1dd9"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "63bc2b759c74d4408c1a398fe785ff7be39023b60be8fe7a2ffb34a2ac14b49f"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "65333ed3cf60488f8271932bd326bac7756b385fa2e5464598b6d5aea98570d2"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "dc8fc37798424477ba03419ab398a984c5a8737f3bf506f2a630ab8b6a8cc911"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "05e63ba3107d53420192f332a5d74bf852f675bf4d8719f8d3efc07891ebfedc"
+  },
+  {
+    "path": "runs/formal/baseline/seed_2/final_model.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "d7d6e91aba1c2213f68127a02f9b8e297d15affa08ae981f364c2af8912f6926"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "909bd8804531c4f1add71da48e0890f56ffd610c36c411bd6f1cf8701900751d"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "1f5b4304abac043da454070338c5d5d09ffb1f815f4f97f52a65670d5132b004"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "8a86e86e644c0fe44566580ebcc513ced24f079f44b129bfd322891445aa83a5"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "40a1d0e94a6f26057b2402d198f3d547a738e95fb118186195b715091c4920a0"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "15ed2af8c6d8ceb7d702b27b23934fefd02b1f33ccf4fbef689598cb9311b555"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "81f5340167e33b34b21afc1bfb260bcfe05f28f8cdbff3dc04e2279914d0b09d"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "2af86e255f96efad8ac504986f627e6736a72a7b7be3a411f181914baf772d73"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "2a88fe7e7083dd98b584e1cffacc97a1f5a53b5f376aea5e223db72e155bd02a"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "f7e95ee2b10eee4729b5ce5a2596457742116d0b330e83942ae30c3bf26cb5a1"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "0e1d52d35c91d6c7ebb668fa098f0af297e00b2688ba9a44f35e631fa1ad8121"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "a95a874d12b9c94183b5a0815bb2c8d27d90db8900fb6dc46d7552473368e901"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "dda8a64a4429e8c5256e333570466d2953acf56518dba640f57b7685d52e33cf"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "9c6fb5fdfb6bc766c048aac495cd06c4c88ae36600e9ebf5c8a041a52286c437"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "36988f90d0f630db66ec2346854e4fb902893ace4ac74c204e7ceeb0facad76e"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "c7f77e2a67b9b72dba5436165593fa8809dbcbac02d154c4e86ab6ad7f8be8ea"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "a60229c3626a9f5595771849a7698b87c9a361084d20d4134e706484c9e8a9f6"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "d009209d0da2390ae40a9b75f3eca61c3c991506a4790cdeb8538e69af925b2a"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "7371180fcd61184c30e123a466e12e6893bcba44c1710edab3c5351e4688575d"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "a0b35a5c6100935b02091f61e0fb897cb42959d324f08e3b76cd620eeb8e38cc"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "4ea65215ea2c78b980b569c452ac0494a4d6569ab6c59dd86fbfcbb3cb58cc3a"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_0/final_model.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "1f5b4304abac043da454070338c5d5d09ffb1f815f4f97f52a65670d5132b004"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "1431338d7a3c5848ee7daf74e865f6379cfdf4b263561f0311853fbbc55cb855"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "e764a0602f3ea66144a17a73fe55b10e7d349ce3db10ae5a337f35da1093422c"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "8dff09a7048bdcc325445cfbc314a0ff60ea544bb43614e847d4bbf587aa402e"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "3bcabba191feda2204bccfbbea7fcf8a956a6eed4c347bb3f6a7daf8809e4d2a"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "edbb7bd6b9fd6b22ef87a3f959e2fec2f1457bb0b46c42a5f799f1135cfe2718"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "aebb9d42690f0e64d237f5d57ae0ecf5025a020f4a831dfdc7d4658aa8ceb004"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "97f647a3533eb8a5fac0ecd1296224d2a4e36b1fc4c824dd495aa8dc2dce2fcf"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c8db34f77b55851ce4ee2ff9082115e29124fe6fdc89e9c0c9c6ad2d7c76571b"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "e885ea74df6955e7e6768eda012a623dee66a45dbac55c6c419a0fd7a40fd1dd"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "8772c4f4548dc87e05a0f711ea3cd0ae3227ba2b6c7b0632aa320800596a7d5f"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "cad4081fb4b4e90745a1d57cf9674f2cf8d66b7c6b01e3facc39221d8991a3ed"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "9af8ca86119eff3c6c354f09305568eac050647e4a4d48bb153904aae27606cd"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "7457c1bb2a1d80f16d2bb6ac92ea35b1a712fc4b0f7e7001cffd2ac454ad6561"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "e2c2029f82a2c3c1a70cbc61d0d807fea810f599f4817b6d4ffa055791c902e1"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "cc53053af5b5416363425a4fd67843702e026b136f578dac25db0c5a64b5216d"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "211c0efe6303d31df9e3c0bd7b489dc923454aff6364140a1f307278b4f74174"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "2363db2ca5fc75488255979468cd566b65e980e6b01b22c4aec98896d72f4d87"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "487a007ab903378ecd401bd87c78dc14ca4afc53b69c50038e8ed121776ae28b"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "f96053f5187678efd3d8f4ad1843407639cb66efd0635055054978ee666eeeab"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "b857b66376995ceca1021a1b573cb79799fcad91c6c4013cd059212821e5bdf5"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_1/final_model.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "e764a0602f3ea66144a17a73fe55b10e7d349ce3db10ae5a337f35da1093422c"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "f480efe10af20069c153cac49dbb73150ac3269429358e1ecdc8b2a34e2a36e1"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "dd8aa240debcd7d2dea5f5a5b836f8932c9c30d4f04665f1ad5740ac3622c117"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "a6da5af0df8c9debd86038c9e15d8071b0404a4ba495f9836751592d7ca23e62"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "41967f74a402ab8f51b041da151ed0cf9e780da584ddf8af84ff04b50eae6abe"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "070ee3c4b7a88774b4847ef500d53ae7e46ab3f461bc8a660841eadcece784c5"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "2932a979f95be33e378221479200b9c9e6536ffac80f1557e63971a736131ac3"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "448e863cd0820a09048452a742dc3de83e074c2bf0ad9ab4027f8113e5b05c96"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "8370574d01cbed7dca969c70d544f38297a1309a76396d413bff73e12304a9ab"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "cbdb400883d4f9cabec34e5c734e1ea3e13d47d69f027b959b636ec517070de5"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "48988e274f62fcd76d519b0a0bc6f0092b641f87994755bb0ed4c1afe1118095"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "3a19bdf3f3b80cb4387a2ee0e31df95ab2cd476d9406d7e578d6378dd25a7892"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "ec8da388c2d029be2254a501851cb3b7924246c5218c250fe58bd7271c327acf"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "ebbf50ced4bb514ed5b697a460efc2c4b9fe7dc66c343cc5ff5728c05fbae3c8"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "585af88e9018e465d3c6f5d2fa18790f8e7f43032abc9cb1bd11217ffd017beb"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "d1483e993e5c282a2b7a3b0ccde00498b313263e6f440581906e99dba4868a33"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "c583a12647b654f3a718f35fefe6a8ba019fdccc7423becd5d4a020bdbe6ce24"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "2a01c51d40c613a7706c8588c0dc57a2b986c23c9f58e3b3cfca1e5beb7c31ab"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "b9ac6a5a84e22ed40fc42af7b0ab48fd0d25932d113bdfd253afba494892dd20"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "afdccf7b1daf7c9435c00713ef5574fa3ff52487db7c9681a97c6bf1c6b1583f"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "161dcabafd6e3a392c1893d7370072dd7e1e12715a31abd05937360857d515ed"
+  },
+  {
+    "path": "runs/formal/curriculum/seed_2/final_model.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "dd8aa240debcd7d2dea5f5a5b836f8932c9c30d4f04665f1ad5740ac3622c117"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "3f9337a0661debf55480cc2a327775c6408e617c14c5d50c14e9a774e2f0369a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "45bb48b29df8a30af87b8fcf4b52273c42d25e455c2544dd5453bf8723149bbc"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "997b8a5229363d457c26d052b92de4bd82a900f78f64ac5f54d86f9230ff83e2"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "d210dbd566fdd37c8bd915b1cf4d76b707d8bcbb598f6e62079a44ad6658fc23"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "a43fee1e3b68634916c775b8bdc01994d7c41bdcbc513e1fd45e4b3c5e3027d6"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "50fad6250eed9cdb63db11cebc087780159ee3516ce15400bc7ba9139cfd4d95"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "d1210945a33d2d5f361f39436ee0801dbba83396f96d282feca6eaf588d9b4ab"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "1a7f21eb63450f2394c4ee17f58e1c2a52b361c605fc003d04fd5f684bddb20a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "1d55445aa844982c84d271ec4702041d2154136e860ed26520e59f7992dc0690"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "45b7cc9cbd7941c75dda15d1fba772dc9a8edaaf9144c2e509bb814aecfd3e45"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "d55cbd6631b5e94ca4798c72f2198d76ce7f0fe41942f1476a322af0a5ec9360"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "7e7fd265fd707f3dc65b931d87d7b3e23a195cb470da3085edf336585b9852a4"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "e49a62c513c6f2db085837b65cda326cef46866801001865d4a4f32205521fe9"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "326ad6eb2f3bdf66d2e16890643d469edff7f61d862e5c56ad5ac19f19ddfff1"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "7dce7df97241f20fe0f145a2495f16f8d357c0614c4ea165feb5c30247ff1b76"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "fd4756d6b26416a7ee376e3601ade1d93fdf05487b0e64bd989517fc186c50d2"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "9fda36079369d8f218be4efe68d8811b6ccf20a36901dbf1cb2fabf807d9d822"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "f387a0eadc6b9ae82706fe8c03e406b6044f82d6678459b649e3df882a752b55"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "d2008d6d0fad53f98534e238f070e5cf87cf1d4f24ace2372733ae29403b0cd8"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "ac80e1d67e01e60f92ea1975028a58f70c095af2807e45afeacf4ec148c29281"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_0/final_model.zip",
+    "method": "baseline",
+    "seed": 0,
+    "sha256": "45bb48b29df8a30af87b8fcf4b52273c42d25e455c2544dd5453bf8723149bbc"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "f67e6647e0f20e10a0b47ed9e3b3e1d836bf7ee3f173810161f57b60f9fdb6d1"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "d86fd8d30c7387de9791b246f3f7c077e7a8fbc327c8b533c8e9be7fff861c9a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "f691d0c63feec8f6e52226b657ebae7f0f78714240f692cf0f45b0e8279d5077"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "4049fe229e24c8d47b34a6acaf0dcde073727334afb4d8cf12ed5741a19d68a8"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "052739b0324105db331a5d2496e58f37f88d918b7a4a3b18c842f44ef02fc8b5"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "c44dfb137ec76034a9c7931e05ffdeed0fa2cc1d1098759bfd8502a62ee2ea0f"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "63d96dba906d074dd2b52e7627cde70d2763ed2d16be43fbe143fa44b85bad00"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "78c91839e1d180738a087b11dfa85d85173a8c98e4387a1de4c5bb84885f376e"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "8fac5d7a85eaead6558d314d32d92b640119471a85a3cd646c7f808c5a51734f"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "248c06ed8d1edfe65b6c54f4a80f40b2790dcf7a9962029975101c0a87133743"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "92b27df51fa4f34bf6e6471422f41905fda1c2afe65ebe46a2b9c140676f421c"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "87b403ba929dea4bc2c0eb84adab88d43c91f56d1ae647f4bc46109e1c55aa51"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "4829fab161367c569de41078d2d4a0037cd3bb90750ec14ff01a220e33b5d647"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "fa59e5dfcc0ce095de8091563e64feac6ee3a1d27a0b5106388579d32a1a4996"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "bbeabc79f3b97cd86f5da66884a768ef73dc0e8264fbe5d73bcf67e1ccb748df"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "cd880d82ea28afea457bb3fa7303a8644417f3387c60af857e9ffd6177ecf32b"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "9109fd3a4587d372ee6a96474ff37225dedc2f9c452406a99faf79f0658ee18a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "70aca78ea68a539ff4c07255da8d320b930f6380a2d6d79b1f337b0fefb924f2"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "6ccd2ce6daa15b06a5625f8a0f888ec4c31dc99a285d66d3003dedf182348658"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "2235136739bcb572a8c6877c5b092a8e42acc1665303118329962626ca029931"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_1/final_model.zip",
+    "method": "baseline",
+    "seed": 1,
+    "sha256": "d86fd8d30c7387de9791b246f3f7c077e7a8fbc327c8b533c8e9be7fff861c9a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_100000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "d58b9325aa46cb253b99a6cddb7b06e27a2da76f2d2f5c1bd0bb6f44194ce1e8"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_1000000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "4c8bacd70291ceda5156a427587234947f88e1328a2e8a559f3104b9801b95fb"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_150000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "656524dad935f6e7275c182ec77f0626a28eb85672498ce3bf8c518ec2396f2b"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_200000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "0a00d60eeaea4d3e7c262834a4766edff18485d2531668b31aa3ad6489ee24d0"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_250000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "f68eeff63766218ed89cb06288ac67bdc38f23080f0aaa51f92372f1882956eb"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_300000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "37178281e655e031f1eb15f914108ca23ba6aa091d668cb1fa2ee87bdc96146d"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_350000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "f7cb1698fe4e3179bc4ed544fa043a212f738c272735a7bd34aac8bf3d9b50be"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_400000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "45bb099b8da3ff689cddd2db6672171742af67cf542ec8976bff6e1ed19ed74b"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_450000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "0c06d336d096790732e5664b0fd175f1bfa87129d2395678328db14851e5fcdf"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_50000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "7ebf5ea83bb90089df632a471e82be14d7df4122981647e4a999215c57888a3c"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_500000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "69e7b120c8bd2e588353a16f113569b574d424d18fcb90d21dadeade44815df3"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_550000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "30b40573c944edebef671dbeed07c8dca8cbf0193ae7497dca6ac3f8f1e8887d"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_600000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "e7c1e6fc1fbd0456dd0604544db31d62aaf018794a086ed9f441c0108b4161d2"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_650000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "0d63a107132b9be4a89c345d5b6e78e48e3699ebf96dd53e735a572e4d731d68"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_700000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "65db6d0b51e0e445a67c659a337696ec2b5619e82b26363ef1b1b44e9a103396"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_750000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "8cb4f3b9577957673b6f24b8dc7c4f222c5ed703b92db3e790b234d48006e386"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_800000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "8904e1d66edd4a6dd378ffa40d5603cbadc511f48806e540d20e607adbe349e0"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_850000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "2e3ac7d9f35a98a9015037c3d3da24944468ca18a215df87adf118da821947fa"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_900000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "c401284e8dfff86d51d6e5fb45e02e1157d3a9b84536118133a28d7a461e56de"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/checkpoints/step_950000.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "dbef886fe9b3e3c2509271d3362e4b8411dc157c3be778e607972ba99c6cfe6a"
+  },
+  {
+    "path": "runs/retrain_entropy001/baseline/seed_2/final_model.zip",
+    "method": "baseline",
+    "seed": 2,
+    "sha256": "4c8bacd70291ceda5156a427587234947f88e1328a2e8a559f3104b9801b95fb"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "61550af88cb2387b9f02445f0e44e2f31a9f5c008f46fc2575c239a2576559a3"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "9f093b781116b28ab315a2b0b72b0a731e099e64b3161ddc4599be4adc5ae489"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "bb40ab23bfb0166cae8ca9623d4dea367aad6823858efb1cfcac8bd01aaf7677"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "cb7c8b5adae4f6aa73c1f664e48035faf3c04d23da2d57fd8f6b8d6ec63d9603"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "1cd8ed7e5c621eff9b2faaf6c31f1f1f32aa5559ce08bf97301c194798e1a1a1"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "a190dcae2ba49a681192529504667ee65f6adbe7a4cefdcbcbc9e26684444489"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "86a3ee5b253ce3a7cdf6d2df1b6887ed9316584c43f93976294a7fcdf7c533bc"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "8406cb19e65f4a5dd8e0a6364a1965c74ddf2861e98872d15b0a0ef5438d9631"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "96174f9f02fc9dcafc52ac4f3282347c5259da35c5fce935973ab0cedfa5757a"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "72be84bd3cef2ef489c450342bd977e0d2f4bc0a1a4593f5835a49e89d61cb66"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "150024defe998e5be76aacdaa3d195765772569948ba49b9653355568a8a885d"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "47fcaf9b5870698cea92117fbb748336dc36fb5e1059e6faf02cbaf548000dd0"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "9f8b60012c6852e657051f42ecd65860959ef0623b82714a05237a782e59f646"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "3ff14cdf2c8e784524194bf172ac791f4426addf3555708b5302df74ad4103e9"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "9fe19ec4b12b257213bf781d7280316480f76f32907b02274772111ac582eb8c"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "227b916dcee41069ea8cf66830032c0704ee7f48e29f59bcd5aa35d79e6280c6"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "c072bf558031afc09bfaa2746ed958ffe3db67d91200200e3c3437b401ab8c4f"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "875aeaee46eb21cfb82dfca5ae308b20af769365cea31a226ea9d97d12fa10b4"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "8258aab0c617e836404a43aebf42ad441ebb88d3002e219fdf5b453ece3cf38e"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "6a0608986ab4586aa44b61348bd2ffc5731a9aed1c1869b4399390f7c38906c3"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_0/final_model.zip",
+    "method": "curriculum",
+    "seed": 0,
+    "sha256": "3b4f9f6b274dd2ed8af70dbfb138a5f298d266c511d2eec32948fc650520cff3"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "8ea904d4d367e7632a9367d428fc2b3621d92bf4f6bfbfe26ba26bf3b530c511"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "b30ccd8979784962edb2c0f5ce0b778c0aa0b7e61c5c826b4dfb3c8ae0a5527a"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "a2dc6578febc6e7d6aee0d20d1ba4ba86639ca51454dc900ba3e2aa09ab98e04"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "225153204e83ade97f1b99b903181d8cdb13de63296bf60096a24da73b63d521"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "680298842b6f841197f89f60395432bbc2d24afbe72d6fb4e9cbdae2c2e4ba83"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "8f489b0ae666504ac241c483d87e70ed50cc228beb2b8f011687f5d8bef6e4a8"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "93bed4b0130390e632408c8ef303fc4191e9f1870cf6fc23dc2a47bb574b0747"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c57b04e18df2849b042647a17de0af349c1f478ca6eee99dedf81b435ae76713"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "10c5e341af644e1b636004c624887acc95ecf2d7739f67c2425c33fc7bb59156"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "3b42a97d3c47854e5ae670c15fb3099b8c17eedcb54c27d0a31c4384cea8205a"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c8f24eafc552ef39206f5f4ffc5449088b9ad7a7688819413318d1c8771eed8d"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "495c6fdff0d520f8e84711c8fb1e3f699fce64c5b166f00f0abb0b745c66a31d"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c87ae2a8d04e35e4fd765d09a86e52ea28dae22b68c3c395200f29a461ba0ec6"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "bcb7aba5fe5467d573b52d4d20bdc232e00d930b8e091bbfd41d9300db32731d"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "90e2ee2dc83a3e2390e5e601dab0ad8e872c13b5778e34e183c78008c4743e04"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "8500a009bef3fea3545df3d3593b311e4e6a0f09b7a41aeaf1e57bf878bc6994"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c24083388c5b7c3a18d99970d5ccfc73287a57c1734838fb3b39ee9322aa1eca"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "339c62d0aac92dc05d18acf1b8c277c566585f3fd021a1ee1743d396ca5de752"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "c815a9ed151b9394594dd411073fe2b6dbc3b5717488cdcd4427faea5bf60907"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "41187c79ecf0be2462d785d0f48ba2a54ebae79166c588a8006e6b05f02590e1"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_1/final_model.zip",
+    "method": "curriculum",
+    "seed": 1,
+    "sha256": "56d0f3d77fba115c20a02dcc01663c88a8107e17771b39426043061feeb99285"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_100000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "347860a9e69a6a0e33099e6574a1e826082274dedaaeadebb47340811e81d3f6"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_1000000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "f9f1788bca2dc81bd6c5b5d180c1202d0d11ddd67f2713c08e701ae4f3fd20c2"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_150000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "164e7fa7fa8e7e3ec41b8c1e4c1ac5e662472bb283f314d8d519b74812c91d97"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_200000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "8b28e58e64118d61a0f73c85e3bf85224466a5f401f611609216dbbba2ce8a1b"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_250000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "fcbb09d986f3982a67c455271067cfc4d23139865489ff70596282febf7f0a9a"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_300000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "a1facc82e67ad114e88546a1fcd241b0dbb23b4104caab8ff0db4f7d9955102e"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_350000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "591faa9145021074e5f9887821b6e0dfd5985c81770420c012875a02cac7a2c8"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_400000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "b7ab859e1f9f2cef91a005c076782b4d9eabcf7929901d375e5f130a87f0b6fa"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_450000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "c1e56eba516048f52ead55ea35f246f272aa7d5654759c489563cdafcec768de"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_50000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "94809a22f6a81c940d7fccb994b7d8a4ea66c8f43b37b6497b6c2c7fc91583b8"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_500000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "a8f3a440e92e122413bb6e2a17c63d23b9334569a1fdea4a0af09998664d64ca"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_550000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "504e0b2773d77cc91eb3a6568c9f9d79b26843754b79872b5e81db69ae69b685"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_600000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "533fa235da7788cddb64491df6f061b643e29e744853c13fddf189a1b796b70b"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_650000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "2b46e0abfa7f68da9195ee36334613f0e5d6bf713b7bd0e916f03382f5d03d34"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_700000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "25a968a244356b268b605fbf0069970e5ffc810524190161a624c5207e23be8d"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_750000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "da175dcdd021ec5514635b601bc82b4e9e4604254cbf886bbfbf7a0509271151"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_800000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "09877282f2f2c0733205cc5e755d75c1692b1d9b02cf7e5030c02e007dbc39c0"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_850000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "d63c22a2436761fba07bddd05812817029267996224df6c5c0234f802354c2b7"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_900000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "35517e1f7aed91f0cb90ae1c8c05093f29b0893870b07f70c197f4cfaa2988f5"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/checkpoints/step_950000.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "166fc3344b792dd5e57d28398ecee678cd6822639c322e46e35fa84a674ededa"
+  },
+  {
+    "path": "runs/retrain_entropy001/curriculum/seed_2/final_model.zip",
+    "method": "curriculum",
+    "seed": 2,
+    "sha256": "1bf805bd266df02091f6bc75bac17c79b145931e9babe23ee3fb72d973a5e55b"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_100000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "7ecc5d04d109fc7f1dd7f7a0f33929e5ac00c779add2bbfb7f67c853dcc063fc"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_1000000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "4136231c6a1ca2529902f3f568fb3d075461fe499e41accfc7b016cd23e67a88"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_150000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "10803e13b13ca929c81b1ef035765b2c45df331f44a1ba29a597c88fbe3ab75a"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_200000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "83e8aa8d29decf6d1db50c0c858f6decb5774e3d40a6580277babc01f13a722d"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_250000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "496d63f142c4f18fb29dec1eeb1403a12cda04d97bb03a905323eade790effc6"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_300000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "2563000eb2cbeefe9f233ef1f20bd8bf22d3a0d66e9237e02a957cff36b90859"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_350000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "7bd05126dbbceccb40673f2d5be1c0c966b2a01b0b3664189485ab206a97359a"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_400000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "fabf909a107d335fe310fae466ff5a899bffc5635ca571e590b43a58a87dcd00"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_450000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "96c2b2e701ddae8e8b6bc64adac2958f392ec62063817a9f63354d3dcafc939f"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_50000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "e9fed3ddfdf882528fb4d88f3fb8db763571272f0c3e4d5725b8cf85271ec7dc"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_500000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "e99d9e213473503999d452ea1702bdf53a8443ba4bcba47e0186ccc4c979e3f7"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_550000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "964d01060d38db91161ecf4966f2bbb6a58c9f2d3573302aafe8ebc229e4217a"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_600000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "ac56c1b25e4b965059ad36b0b2083cc562f79a51e7645803226b5cb21b8aac9f"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_650000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "ce21807f6e3f88dcf4b04b3847c23e2421d4c9e8bb719893e3874d889a19b028"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_700000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "46b2da46b0867b39f23e2b7870149e0b341addffa8830ec8ee1a2f64ac99571a"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_750000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "ba6b12e33381a3d9b0b1a8e59d858f9a3131da299e82a73c357c0f0e8113c174"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_800000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "349ba26dfec258fed7534892fba0c527b65f5b40e63c1e7ef7f7dc57cc77874f"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_850000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "2fc4be216502f2c786300ccbba26c810aa70280992ed4a61775047e4c99789d7"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_900000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "fc4d4d4f61885afeb01b5eb46834f48427280a049a16f08b8ddf767b1091659d"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/checkpoints/step_950000.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "988ecb4564b34fc5ff8e53066a1064f56e381511d1e4f9197fae12fc44a0d235"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_0/final_model.zip",
+    "method": "interleaved",
+    "seed": 0,
+    "sha256": "c26672e1aa7c9a672e7a338b17759e061e962aa5dd78d673e40cdb5381b3b18b"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_100000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "e2e124c6ec97ec7be64e8492610a9dc545c602909d436bed5657310702c4b04b"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_1000000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "86f715131bc43a96e2785e78a0b38a20702fe55b58d007d54867477ae655e147"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_150000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "c40de370aba2efe8d45d348bb4f04c01db012b8205871174a0ba945d405cfea0"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_200000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "94e2f0d5916f2b8412bd7522f05e02a27c486fa0a65a0dbd2f63b843f8de633e"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_250000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "8d54440456bc6fd4f6713b287131f74b146cfbe58b83145483ec799953219069"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_300000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "9a0b953c8c52d9155c39ac800b82b079092c86cd43cf40918aff6a4d7162ea1f"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_350000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "af8348565e039bb5d465c9a34a15dff42b15edc180a74cd5b9e2eb3b43443927"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_400000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "ab32a906b65b5376d81f114da4b3c1ab2b40326cb4a5a26abdda1d3ff2b06920"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_450000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "32339f0da339fbeb2fc479137027175d50cc430ba212f534f7eaef9a3c2a97bb"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_50000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "ee10dc8a7bcdfb7eae67d446f1491599f29a19667430091eb95632eb812091d9"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_500000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "83c056f6b1226fbafe6e7eea0ecd3450e484669f82c7bad86c6052d66acd4885"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_550000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "c1f42a557e08b026794a187c227e00fcbe1d2edff4fe8dad2420b3b998b8010e"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_600000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "38913f21e852dc410bab8abe453914e4cc9da4ac5cfdd8f9042692e78c22dbd3"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_650000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "ff91aef188e417d23146bc4c8be04a0460b347ae47f57bb59dc1d377d9c66083"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_700000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "812d1099fc375bfb961d9642790fdcd21d27c13f19a1f26c75ea56882ffe2a8b"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_750000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "3bc586dc551784c6a656604e5d9a0515a2f805af25083490701b54f7eb214fd0"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_800000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "001988f39f4672f0e2cc725d7077814c487a1ba49181ff80b2d5621b86423528"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_850000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "f901cf369740ebbe6121a0d526e12b53479c7d0d9e0e9c6c3d7212026b8500d9"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_900000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "8662ca62fb779ef6222998529b0444d766c18a16bc03272cc5c1b4acde685b29"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/checkpoints/step_950000.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "2294feabb0c919d2332c5c618b3058c09148dd1e0138fd5b2ba1197656109fae"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_1/final_model.zip",
+    "method": "interleaved",
+    "seed": 1,
+    "sha256": "c2b88c141f7878ba2462e6fd0830b991097789c042a4169447b89837ac9bb96d"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_100000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "3c0a22ad56db199763c80ddcbae0cd8a2a411eb2dd5a725124400633e5f40044"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_1000000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "7a1cddab0db220d30f495b778d01e09e1338573bb756e8e4fd454772bc4b1410"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_150000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "2c7e129d9af4c091839d4500d3863f387a6cc4f1e1bc32daba06f74082525c97"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_200000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "5cabf360c3038b55de443082da602cbaaa2eddfc51533bc66ee541b3f034177a"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_250000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "82b6101b4f24803956d05f66f409ecb487189518088cecafd36d5b2f452027d1"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_300000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "9079cbc6ff53811fd70f01f8244d7fa92df5daa5647f2798fb12b66c2b1c8889"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_350000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "5d3cf0cc630411e55d2eb22e13f167bcbe2b7b28c18f51ce6ea004b69e764962"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_400000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "db04558c4e399dbc3cc106bca9b87ad600d0cc56aa4979cec65cfcecde6acfe5"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_450000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "4b943d77fbf8b235149a904a3572bfe25bef2af096a7fa5492dc8599cd05cfc3"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_50000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "7479ca5815fd2de59871fed0448a62ac34d1aa7dc50da4f8f6d88470d0004d69"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_500000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "c19ff87c03a0352373e4be78a108a64a27c0361cf8bf13be97fe3012b3dae7d5"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_550000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "813f3ab855dc377ee03dc4fe457dfaae74123fcdb5370ea1a610e3525983de92"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_600000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "44900ffc642cd626f28e1bdef7c585b84b0f5de2d2bbb6ecf9904609a27fd7f9"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_650000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "4e19940843df0390bda87f05c9ff54a2a8e0c99dba57d62fe2be1553af3ffd2d"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_700000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "c4b230f47bbe9ee511f3dc64760c61213ff4eaf9b234ccbccb9611076037fff8"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_750000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "12b936e3047ebd411c434d14daaba9f36159e9b4b015b2388bb208859db0fc94"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_800000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "c475c066d6880f0cc725657b3fd45d556b06eda83cbf5a8753025cb8e21894a4"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_850000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "b968b7cdff5a2862200c220d098db6fc84fe9ca28b8a640e04173333b11ea318"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_900000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "736ac63baffe9fe9c106b39fe7872d666901730134efbf92c4dac64285cb9230"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/checkpoints/step_950000.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "2b59c9c3ba11610d190379d86428252ed6bd17b3e6cd8c560fa4dc539e525f1b"
+  },
+  {
+    "path": "runs/interleaved_entropy001/interleaved/seed_2/final_model.zip",
+    "method": "interleaved",
+    "seed": 2,
+    "sha256": "7a1cddab0db220d30f495b778d01e09e1338573bb756e8e4fd454772bc4b1410"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_100000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "c44d00c65b251188ed3ec1415eb8fa08f91c3513a18c556efb714aa6fb92ad29"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_1000000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "8e0c47f4e4943cf3120ae699c78c4eb1f9e6bb086bde0412b600e847d42abea4"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_150000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "f86fb8c0c23c1aa4c03c9c2f35ba88228f5160f01c3c33ec4e25b92fc4f9787f"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_200000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "a03f5307433fc9fe663b8f0071dcfeb3bf6a1a1a6ebac561590b66a326811764"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_250000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "0925da2ae0e169ec032b2b1d9119841c7766c458d0d4546cbba55d5904c6bc3d"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_300000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "fd58148497566649e78b9cda7602fc4a47e12040e31806dd0cfabcbb7cac5857"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_350000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "90d46026acddb3a66e66635e1bda3ae2cc75aedebbf4448062e67d64d9445104"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_400000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "babba374e8b19ca62f4298a4d12def4dfca53d1e47d20c96f91d2331fe0cea32"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_450000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "47bedadcd92d7c71ffab70c773703c7a9143ae6bfd6b74774f446b44b3d96deb"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_50000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "e0645b572db0e905703a3cd0e1fa1379c22b33bd97dae8764529c0d8343a4e05"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_500000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "eac465db83638f0aafccbb401a42bb8e56d84267cd6ae7e165e8e4db2cb2442a"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_550000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "e9f724c8e85321c17fc39a6cece875113d7ed9bbb97b84c0d113c375901b81cb"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_600000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "7b2961015b0a0e60e80f7f6bd124c7fd2f7ee2a55b4385c897c911b55c30fcff"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_650000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "efd2c7dc48ac833da204a16b8e3fe763c7d0f7337f821152c491462d7b1b63ef"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_700000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "6387699b57dabf3842f9f3bead5b56313940b9cf6f809445cb6ce98e31f3f1e2"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_750000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "2be1723801f1385a178c0d902b234fb48071be6d9c6155a10b7ba348f0f91a98"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_800000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "8e5cbbbac78e9eaf39d8c3b4c8cb7a07ddec330bfcdd085fa677c779943582cb"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_850000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "33a9c4b4a352ec738b0679b4fa59a9d65651f123315a1bd9b92df260f1af2493"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_900000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "bd93bf83002f950fe6380c3b803da2f4ba7ebc818824d31421bf0b24a75d6537"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/checkpoints/step_950000.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "2c4c3cb8fd42b10ec0109fe8c37f613f4538db83619687fec093fe421b6aeb71"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_0/final_model.zip",
+    "method": "interleaved_late",
+    "seed": 0,
+    "sha256": "e0169bf6f43c4fc67360943cd30fbc1c1d89dbf94253530b0831cbf87d4381cf"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_100000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "a0b303b49e62ff54afdd75efd6360ffb1045547a19eb7bbb6002e8f8c477ec80"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_1000000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "f991382e4ef42c0fbb33a6adf623ab306433ee893257c87bb2b457ab01c750ec"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_150000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "cde0380070299a030be4548eb22c5f717c17786413fab5dd90a569861cf796a9"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_200000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "f55a69a265add5ada87f44dff75f53e43cff90d73741770539e34bacdf632061"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_250000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "67d7d798bcb3be3b4c1f09cdedfad6442cc04e5a6005c08fe30d7d15e355e546"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_300000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "6f68ad7a6be957f29076c3bff19796c67a65c2d8b8d06fd34b91623ed79f34f6"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_350000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "243b5e68f560982c7bd15c637058922abae056644383e2bd66cac9e68f8292c2"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_400000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "216430d4d4195b783e83ebafd94ecc5706bbe95a8ab271728246e7dda3df6fd9"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_450000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "994dd5563da0658ecf8d5ef5bc6e3f64cf0d770c4580361f95624669f1b20c1b"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_50000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "bf72aafc65d6ff7f7397bd5064debc9d04a6b8f475942bcd13faea6ffac643f5"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_500000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "a16cbfa6d09ed950fe47be04e5bd1a88f377f2290699f4feda31ffc8563065c9"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_550000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "9177dba92ffeaa0a6250b194c9ce941b19f1ba9b67611fb46fb66135620a002c"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_600000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "3667419a2fe7855802364e0c4da726453ac790549ed31ea0534fc30258b69f3a"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_650000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "484ff97e042cc3891709bdd85ec4b18ed87414fea3e9b248a001547814f8b3cc"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_700000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "bd5bd61ac21206b9b00e18f3a2c2d5dadfed2cd977b87289793c98dbf86bfd69"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_750000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "3548df07668cbec2ac18e0a3b850ede32a931d375ab5f1cb3cd7dd614c238629"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_800000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "4ef0a2e10075cca9a4cdd458cd31652a09140115213e68db5eda8d573ea2d6cb"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_850000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "3c5903c3eb3c538692eca45f4b410afc528485e0f092dbd87fbff74340a52dd5"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_900000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "0fc78967fb04cc4e03273d5f9b168a29b6bcc5ace84b1d30beb5eff87898653a"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/checkpoints/step_950000.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "a82932da6ba3dfbd608f4db3d4a77b161d0be3bff691eb0a582c1f2d9eea967c"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_1/final_model.zip",
+    "method": "interleaved_late",
+    "seed": 1,
+    "sha256": "f991382e4ef42c0fbb33a6adf623ab306433ee893257c87bb2b457ab01c750ec"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_100000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "a3add71fa9e3dce4f76073629dc16baa2e1301a596dba52e2e69d0ee8223fb46"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_1000000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "b538a0145f9fcb6ce6daaff009d53d7ac0ebadcb174628b893dfc3277f4068e0"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_150000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "eb496c34d7064a87b467fa1301a6a84ef0c4c7987e3db10bc912b414e2de539f"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_200000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "fb8cfd861f8d10622290ce89afc412ec689c46311a0619b31bd89e8b998d4447"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_250000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "c80136298fd4fd8a1ad796d69a40f26d0d0f8090becf9b391aa73009f26f2a49"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_300000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "baef25aa50ffe25f49dd013fbdfce334458afb3beee14a4165e063a97ebe4204"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_350000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "b9af3ef3544cc76409a108a906cfac745c594b31c2930aff774badebdb87f96e"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_400000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "a5d27d1858cf20f78f0e6c7fca421b33ea6c6ccabac712b25368946ce302f279"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_450000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "e0c2cc3062e8b01983b2972ffa38d44ac88250afa87ba75fc1ea4b9e241d5e72"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_50000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "6bd2521a5dfea6578adc7f70af65f152193b74ca6d15c12b27e01048e58afafc"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_500000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "93d6fba6010fd35f1ed562067544cf4f0877111d4eaa71ce4ca0fc3237029b1a"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_550000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "24caac80d3eb419715b2dad832bdbfd857b27d28a75a710b6f14c131c5de2ef0"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_600000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "07b2fcaf6d42925b3690df918cbac7c70291c4c18814d1344cf50335a4b66d7c"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_650000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "76de1e67ba68a2c80bf1802762c8d0dc4d2e108dabc1b56253efc80d3d87bceb"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_700000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "367a0c6d5148a5be784ea6d63cbde24afb8086dccba9fc11e135d474515ac87d"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_750000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "a1292cee805c1794f5729e0a1fe90ca2061d70ffb6821f670c3c3c69e292fd7d"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_800000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "1ba26ae83ce3819480395d6a1afc21deeb5c58e91f0513002da56f2151744d93"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_850000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "8800e978fe9c618d5776302406fb759e16389a817d0ab29728b50224d2baf589"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_900000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "b5095b772de8a443c43d6a7701114842277ac267569abfb0bf56dea7c24f8c07"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/checkpoints/step_950000.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "dbc04562d9ea83f27274853073b8b0088ef6b633ae2038e97cad2d616dd64d16"
+  },
+  {
+    "path": "runs/late_entropy001/interleaved_late/seed_2/final_model.zip",
+    "method": "interleaved_late",
+    "seed": 2,
+    "sha256": "b538a0145f9fcb6ce6daaff009d53d7ac0ebadcb174628b893dfc3277f4068e0"
+  }
+]

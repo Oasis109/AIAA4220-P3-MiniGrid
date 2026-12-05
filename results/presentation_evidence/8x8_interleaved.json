@@ -1,0 +1,10272 @@
+{
+ "method": "interleaved",
+ "model": "runs/interleaved_entropy001/interleaved/seed_0/final_model.zip",
+ "train_seed": 0,
+ "episode_seed": 100002,
+ "env_id": "MiniGrid-DoorKey-8x8-v0",
+ "steps": 640,
+ "success": false,
+ "episode_return": 0.0,
+ "terminated": false,
+ "truncated": true,
+ "start": [
+  3,
+  1
+ ],
+ "objects": {
+  "key": [
+   2,
+   2
+  ],
+  "door": [
+   4,
+   1
+  ],
+  "goal": [
+   6,
+   6
+  ]
+ },
+ "trajectory": [
+  {
+   "step": 1,
+   "action": "forward",
+   "position_before": [
+    3,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 2,
+   "carrying_key": false,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 2,
+   "action": "left",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 1,
+   "carrying_key": false,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 3,
+   "action": "pickup",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 4,
+   "action": "forward",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 5,
+   "action": "forward",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    3
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 6,
+   "action": "forward",
+   "position_before": [
+    2,
+    3
+   ],
+   "position_after": [
+    2,
+    4
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 7,
+   "action": "forward",
+   "position_before": [
+    2,
+    4
+   ],
+   "position_after": [
+    2,
+    5
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 8,
+   "action": "right",
+   "position_before": [
+    2,
+    5
+   ],
+   "position_after": [
+    2,
+    5
+   ],
+   "direction": 2,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 9,
+   "action": "right",
+   "position_before": [
+    2,
+    5
+   ],
+   "position_after": [
+    2,
+    5
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 10,
+   "action": "forward",
+   "position_before": [
+    2,
+    5
+   ],
+   "position_after": [
+    2,
+    4
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 11,
+   "action": "forward",
+   "position_before": [
+    2,
+    4
+   ],
+   "position_after": [
+    2,
+    3
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 12,
+   "action": "forward",
+   "position_before": [
+    2,
+    3
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 13,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 14,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 15,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 16,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 17,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 18,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 19,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 20,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 21,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 22,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 23,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 24,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 25,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 26,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 27,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 28,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 29,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 30,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 31,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 32,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 33,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 34,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 35,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 36,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 37,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 38,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 39,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 40,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 41,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 42,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 43,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 44,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 45,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 46,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 47,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 48,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 49,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 50,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 51,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 52,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 53,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 54,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 55,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 56,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 57,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 58,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 59,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 60,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 61,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 62,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 63,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 64,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 65,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 66,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 67,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 68,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 69,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 70,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 71,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 72,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 73,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 74,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 75,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 76,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 77,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 78,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 79,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 80,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 81,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 82,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 83,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 84,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 85,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 86,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 87,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 88,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 89,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 90,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 91,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 92,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 93,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 94,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 95,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 96,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 97,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 98,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 99,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 100,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 101,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 102,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 103,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 104,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 105,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 106,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 107,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 108,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 109,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 110,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 111,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 112,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 113,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 114,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 115,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 116,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 117,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 118,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 119,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 120,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 121,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 122,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 123,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 124,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 125,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 126,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 127,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 128,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 129,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 130,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 131,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 132,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 133,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 134,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 135,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 136,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 137,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 138,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 139,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 140,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 141,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 142,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 143,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 144,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 145,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 146,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 147,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 148,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 149,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 150,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 151,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 152,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 153,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 154,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 155,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 156,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 157,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 158,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 159,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 160,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 161,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 162,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 163,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 164,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 165,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 166,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 167,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 168,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 169,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 170,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 171,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 172,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 173,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 174,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 175,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 176,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 177,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 178,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 179,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 180,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 181,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 182,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 183,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 184,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 185,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 186,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 187,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 188,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 189,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 190,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 191,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 192,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 193,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 194,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 195,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 196,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 197,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 198,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 199,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 200,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 201,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 202,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 203,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 204,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 205,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 206,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 207,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 208,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 209,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 210,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 211,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 212,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 213,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 214,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 215,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 216,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 217,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 218,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 219,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 220,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 221,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 222,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 223,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 224,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 225,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 226,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 227,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 228,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 229,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 230,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 231,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 232,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 233,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 234,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 235,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 236,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 237,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 238,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 239,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 240,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 241,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 242,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 243,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 244,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 245,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 246,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 247,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 248,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 249,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 250,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 251,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 252,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 253,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 254,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 255,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 256,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 257,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 258,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 259,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 260,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 261,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 262,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 263,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 264,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 265,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 266,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 267,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 268,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 269,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 270,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 271,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 272,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 273,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 274,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 275,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 276,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 277,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 278,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 279,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 280,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 281,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 282,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 283,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 284,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 285,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 286,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 287,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 288,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 289,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 290,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 291,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 292,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 293,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 294,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 295,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 296,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 297,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 298,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 299,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 300,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 301,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 302,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 303,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 304,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 305,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 306,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 307,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 308,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 309,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 310,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 311,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 312,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 313,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 314,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 315,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 316,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 317,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 318,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 319,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 320,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 321,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 322,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 323,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 324,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 325,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 326,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 327,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 328,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 329,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 330,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 331,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 332,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 333,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 334,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 335,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 336,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 337,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 338,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 339,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 340,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 341,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 342,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 343,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 344,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 345,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 346,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 347,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 348,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 349,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 350,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 351,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 352,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 353,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 354,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 355,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 356,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 357,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 358,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 359,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 360,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 361,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 362,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 363,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 364,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 365,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 366,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 367,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 368,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 369,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 370,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 371,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 372,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 373,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 374,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 375,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 376,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 377,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 378,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 379,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 380,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 381,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 382,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 383,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 384,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 385,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 386,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 387,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 388,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 389,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 390,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 391,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 392,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 393,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 394,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 395,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 396,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 397,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 398,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 399,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 400,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 401,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 402,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 403,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 404,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 405,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 406,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 407,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 408,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 409,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 410,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 411,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 412,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 413,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 414,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 415,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 416,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 417,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 418,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 419,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 420,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 421,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 422,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 423,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 424,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 425,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 426,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 427,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 428,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 429,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 430,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 431,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 432,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 433,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 434,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 435,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 436,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 437,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 438,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 439,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 440,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 441,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 442,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 443,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 444,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 445,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 446,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 447,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 448,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 449,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 450,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 451,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 452,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 453,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 454,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 455,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 456,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 457,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 458,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 459,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 460,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 461,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 462,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 463,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 464,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 465,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 466,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 467,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 468,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 469,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 470,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 471,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 472,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 473,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 474,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 475,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 476,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 477,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 478,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 479,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 480,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 481,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 482,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 483,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 484,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 485,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 486,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 487,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 488,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 489,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 490,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 491,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 492,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 493,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 494,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 495,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 496,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 497,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 498,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 499,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 500,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 501,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 502,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 503,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 504,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 505,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 506,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 507,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 508,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 509,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 510,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 511,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 512,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 513,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 514,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 515,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 516,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 517,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 518,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 519,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 520,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 521,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 522,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 523,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 524,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 525,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 526,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 527,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 528,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 529,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 530,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 531,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 532,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 533,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 534,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 535,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 536,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 537,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 538,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 539,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 540,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 541,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 542,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 543,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 544,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 545,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 546,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 547,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 548,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 549,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 550,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 551,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 552,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 553,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 554,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 555,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 556,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 557,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 558,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 559,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 560,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 561,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 562,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 563,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 564,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 565,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 566,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 567,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 568,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 569,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 570,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 571,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 572,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 573,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 574,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 575,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 576,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 577,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 578,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 579,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 580,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 581,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 582,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 583,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 584,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 585,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 586,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 587,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 588,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 589,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 590,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 591,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 592,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 593,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 594,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 595,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 596,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 597,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 598,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 599,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 600,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 601,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 602,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 603,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 604,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 605,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 606,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 607,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 608,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 609,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 610,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 611,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 612,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 613,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 614,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 615,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 616,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 617,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 618,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 619,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 620,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 621,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 622,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 623,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 624,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 625,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 626,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 627,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 628,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 629,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 630,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 631,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 632,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 633,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 634,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 635,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 636,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 637,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 638,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 639,
+   "action": "right",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 640,
+   "action": "left",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  }
+ ]
+}

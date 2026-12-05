@@ -1,0 +1,10 @@
+method,seed,6x6,8x8
+curriculum,0,99,85
+curriculum,1,99,78
+curriculum,2,97,60
+interleaved,0,94,55
+interleaved,1,96,63
+interleaved,2,98,56
+interleaved_late,0,97,52
+interleaved_late,1,90,78
+interleaved_late,2,92,60

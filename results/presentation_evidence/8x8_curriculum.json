@@ -1,0 +1,416 @@
+{
+ "method": "curriculum",
+ "model": "runs/retrain_entropy001/curriculum/seed_0/final_model.zip",
+ "train_seed": 0,
+ "episode_seed": 100002,
+ "env_id": "MiniGrid-DoorKey-8x8-v0",
+ "steps": 24,
+ "success": true,
+ "episode_return": 0.96625,
+ "terminated": true,
+ "truncated": false,
+ "start": [
+  3,
+  1
+ ],
+ "objects": {
+  "key": [
+   2,
+   2
+  ],
+  "door": [
+   4,
+   1
+  ],
+  "goal": [
+   6,
+   6
+  ]
+ },
+ "trajectory": [
+  {
+   "step": 1,
+   "action": "forward",
+   "position_before": [
+    3,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 2,
+   "carrying_key": false,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 2,
+   "action": "left",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 1,
+   "carrying_key": false,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 3,
+   "action": "pickup",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 4,
+   "action": "forward",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 5,
+   "action": "forward",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    3
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 6,
+   "action": "forward",
+   "position_before": [
+    2,
+    3
+   ],
+   "position_after": [
+    2,
+    4
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 7,
+   "action": "right",
+   "position_before": [
+    2,
+    4
+   ],
+   "position_after": [
+    2,
+    4
+   ],
+   "direction": 2,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 8,
+   "action": "right",
+   "position_before": [
+    2,
+    4
+   ],
+   "position_after": [
+    2,
+    4
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 9,
+   "action": "forward",
+   "position_before": [
+    2,
+    4
+   ],
+   "position_after": [
+    2,
+    3
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 10,
+   "action": "forward",
+   "position_before": [
+    2,
+    3
+   ],
+   "position_after": [
+    2,
+    2
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 11,
+   "action": "forward",
+   "position_before": [
+    2,
+    2
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 3,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 12,
+   "action": "right",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    2,
+    1
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 13,
+   "action": "forward",
+   "position_before": [
+    2,
+    1
+   ],
+   "position_after": [
+    3,
+    1
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": false,
+   "reward": 0.0
+  },
+  {
+   "step": 14,
+   "action": "toggle",
+   "position_before": [
+    3,
+    1
+   ],
+   "position_after": [
+    3,
+    1
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 15,
+   "action": "forward",
+   "position_before": [
+    3,
+    1
+   ],
+   "position_after": [
+    4,
+    1
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 16,
+   "action": "forward",
+   "position_before": [
+    4,
+    1
+   ],
+   "position_after": [
+    5,
+    1
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 17,
+   "action": "right",
+   "position_before": [
+    5,
+    1
+   ],
+   "position_after": [
+    5,
+    1
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 18,
+   "action": "forward",
+   "position_before": [
+    5,
+    1
+   ],
+   "position_after": [
+    5,
+    2
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 19,
+   "action": "forward",
+   "position_before": [
+    5,
+    2
+   ],
+   "position_after": [
+    5,
+    3
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 20,
+   "action": "forward",
+   "position_before": [
+    5,
+    3
+   ],
+   "position_after": [
+    5,
+    4
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 21,
+   "action": "forward",
+   "position_before": [
+    5,
+    4
+   ],
+   "position_after": [
+    5,
+    5
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 22,
+   "action": "forward",
+   "position_before": [
+    5,
+    5
+   ],
+   "position_after": [
+    5,
+    6
+   ],
+   "direction": 1,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 23,
+   "action": "left",
+   "position_before": [
+    5,
+    6
+   ],
+   "position_after": [
+    5,
+    6
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.0
+  },
+  {
+   "step": 24,
+   "action": "forward",
+   "position_before": [
+    5,
+    6
+   ],
+   "position_after": [
+    6,
+    6
+   ],
+   "direction": 0,
+   "carrying_key": true,
+   "door_open": true,
+   "reward": 0.96625
+  }
+ ]
+}
