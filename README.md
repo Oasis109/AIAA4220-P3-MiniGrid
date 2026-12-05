@@ -112,3 +112,17 @@ python record_video.py --model runs/formal/curriculum/seed_0/final_model.zip --e
 - CNN 原始实现归属及许可说明见 `docs/SOURCES.md`。
 - DoorKey：https://minigrid.farama.org/main/environments/minigrid/DoorKeyEnv/
 - SB3 PPO：https://stable-baselines3.readthedocs.io/en/stable/modules/ppo.html
+
+## Post-opening curriculum experiment
+
+Each arm shares the same 600k-step PPO checkpoint (200k steps on 5x5, then 400k on 6x6). Both continue for 400k steps on 6x6. During the first 300k continuation steps, each replay worker starts 30% of eligible episodes from its most recent genuine door-opening state. The final 100k steps use ordinary starts for new episodes. The control uses ordinary starts throughout.
+
+Generate a compatible checkpoint using the existing curriculum trainer, then run both arms with the same file. Example for seed 0 (repeat with seeds 1 and 2):
+
+```sh
+python train.py --config configs/formal_entropy001.json --method curriculum --seed 0 --output runs/shared_prefix
+python postdoor_1m.py 0 control --checkpoint runs/shared_prefix/curriculum/seed_0/checkpoints/step_600000.zip
+python postdoor_1m.py 0 replay --checkpoint runs/shared_prefix/curriculum/seed_0/checkpoints/step_600000.zip
+```
+
+Each arm writes the model, replay counts and per-episode 6x6 and 8x8 evaluations under `runs/postdoor_1m/`. In the three-seed paired experiment, 8x8 full-task successes were 162/300 (control) and 213/300 (replay). From matched open-door starts, successes were 240/300 and 265/300 respectively.
