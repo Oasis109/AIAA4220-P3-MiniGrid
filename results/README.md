@@ -10,7 +10,9 @@
 
 每轮 `runs/` 中保留每种方法、每个种子的完整配置与运行元数据、环境快照、训练 Monitor、PPO 更新日志、逐回合验证/测试结果和训练指标。每轮 `analysis/` 包含汇总表、配对差值和图表；初始轮另有 seed 2 演示与轨迹。
 
-训练模型、检查点 ZIP、虚拟环境没有上传。独立复算汇总无需模型；重新执行策略评估需要本地模型或重新训练。`MANIFEST.json` 记录所复制文件的来源、字节数和 SHA256。复制内容保持原样，包括原始运行路径与当时的软件/源代码版本记录。
+正式实验的 18 份最终模型与 360 个检查点见[模型与检查点下载](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/releases/tag/experiment-models-v1)。按轮次和方法分成六包，每包含种子 0、1、2。在仓库根目录解压可还原评估脚本使用的 runs/ 路径。model_index.json 列出每份权重的相对路径、方法、种子和 SHA256。`MANIFEST.json` 记录所复制文件的来源、字节数和 SHA256。复制内容保持原样，包括原始运行路径与当时的软件/源代码版本记录。
+
+交错组的训练日志和配置见 interleaved_entropy001/runs/ 和 late_entropy001/runs/。20 节点泛化评估见 checkpoint_generalization/every_50k/。展示视频、图和四条逐步轨迹见 presentation_evidence/。
 
 ## 复算汇总图表
 
