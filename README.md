@@ -1,5 +1,43 @@
 # AIAA4220-P3-MiniGrid
 
+## Final report experiments · 最终报告实验
+
+报告比较三种晚期训练设置：普通起点（No replay）、拿钥匙后 replay、开门后 replay。每个策略的训练预算为 100 万环境步。报告以 6×6 完整任务成功率为课程主指标，以 8×8 正常起点成功率衡量零样本迁移。[固定版本的实验归档与验证曲线](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/tree/c4eebf15f3c90fe49f0042e65e0b5b125b9155b0/results/stage_comparison)
+
+| 训练设置 | 6×6 最终测试 | 8×8 最终测试 |
+|---|---:|---:|
+| No replay | 572/600（95.33%） | 350/600（58.33%） |
+| Replay after key pickup | 582/600（97.00%） | 395/600（65.83%） |
+| Replay after door opening | 572/600（95.33%） | 418/600（69.67%） |
+
+每组使用训练 seed 0、1、2、12、13、14，各测试相同的 100 张地图（地图 seed 100000–100099）。三个早期训练前缀分别由 0/12、1/13、2/14 共享。旧实验的 0–2 已计入这六个 seed，每个方法与 seed 的组合只计一次。Direct PPO 单列为三个 seed 的复现基线。下方历史实验中的 74.33% 对应另一批标准课程模型。
+
+### 从保存的模型复核成绩（仅评估）
+
+在本页所在的 `main` 仓库根目录，按下方“环境安装”准备依赖。下载[原实验 data.zip](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/blob/2e6be6574594fda2b74a1b23e099d65c51402fb2/results/three_experiment_archive/data.zip) 和[阶段实验 runs.zip](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/blob/c4eebf15f3c90fe49f0042e65e0b5b125b9155b0/results/stage_comparison/runs.zip)（在 GitHub 文件页选择 **Download raw file**），放在仓库根目录，保留压缩格式。
+
+```bash
+python evaluate_final.py data.zip runs.zip final-normal-start.csv
+```
+
+程序用 CPU 加载 3 个 Direct PPO 和 18 个阶段实验最终模型，在 6×6 和 8×8 上执行确定性策略，逐 seed 显示结果，并汇总上表。输出 CSV 共 4,200 个正常起点回合，包含方法、seed、地图、成功标记、回报、步数和任务阶段。输出文件需使用新文件名。持钥匙和开门起点诊断的原始记录已包含在阶段实验归档中。
+
+### 复现阶段训练（会运行 PPO 训练）
+
+以下示例从归档的 60 万步前缀训练到 100 万步，运行拿钥匙后 replay 的 seed 12。先从 **main 仓库根目录**执行，使用新的工作目录，并只提取三个前缀文件，使训练输入与已保存的最终模型分开。
+
+```bash
+git fetch origin feature/postdoor-curriculum
+git worktree add --detach ../minigrid-stage-training c4eebf15f3c90fe49f0042e65e0b5b125b9155b0
+unzip runs.zip 'runs/formal_567/*/seed_*/checkpoints/step_600000.zip' -d ../minigrid-stage-training
+cd ../minigrid-stage-training
+python stage_comparison.py 12 key
+```
+
+训练脚本接受 `control`、`key`、`replay` 三种方法。它会写入 `runs/stage_comparison/<方法>/seed_<编号>/`。若工作目录中已有 `runs/postdoor_1m/<方法>/seed_<编号>/final_model.zip`，脚本会改为加载该模型。复核已有结果请使用上方的 `evaluate_final.py`。
+
+## 历史实验：Direct PPO 与标准课程
+
 MiniGrid DoorKey：PPO 与课程学习
 
 AIAA4220 期末仿真项目。研究问题：**在总计 100 万训练环境步的预算下，先在 5×5 上学习，能否改善 6×6 的学习效率与 8×8 的零样本泛化？**
