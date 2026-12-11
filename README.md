@@ -104,16 +104,7 @@ python train.py --config configs/formal.json --method curriculum --seed 0 --outp
 
 CNN 架构、128 维特征和图像预处理沿用官方教程。项目通过 `DummyVecEnv` 在同一进程中运行 4 个环境，每个环境采集 250 步，每个 rollout 共 1,000 步，`batch_size=250`。这样每 5 万步的验证和 20 万步的环境切换都落在完整 rollout 的边界上。
 
-## 4. 重新评估与录像
-
-```bash
-python evaluate.py --model runs/formal/baseline/seed_0/final_model.zip --config configs/formal.json --output outputs/recheck_baseline_seed0.csv
-python record_video.py --model runs/formal/curriculum/seed_0/final_model.zip --episode-seed 100000 --output outputs/videos/episode_100000.mp4
-```
-
-8×8 录像增加 `--env-id MiniGrid-DoorKey-8x8-v0`。按最终结果 CSV 中的 `success` 字段选择成功或失败回合。录像同时生成 JSON 轨迹，包含动作、位置、方向和奖励。
-
-## 5. 输出文件
+## 4. 输出文件
 
 每个 `runs/<experiment>/<method>/seed_<n>/` 包含：
 
