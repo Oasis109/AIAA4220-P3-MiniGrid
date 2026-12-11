@@ -10,7 +10,8 @@ from stable_baselines3.common.vec_env import DummyVecEnv
 from common import make_env, write_csv, write_json
 
 class DoorReplay(gym.Wrapper):
-    def __init__(self, seed, enabled):
+    def __init__(self, seed, enabled, probability=0.3):
+        self.probability = probability
         super().__init__(make_env("MiniGrid-DoorKey-6x6-v0"))
         self.rng = np.random.default_rng(seed)
         self.enabled = enabled
@@ -21,7 +22,7 @@ class DoorReplay(gym.Wrapper):
         obs, info = self.env.reset(**kwargs)
         self.replay = False
         # Four synchronous workers: 75k local steps = 300k training steps.
-        if self.enabled and self.elapsed < 75000 and self.snapshot is not None and self.rng.random() < 0.3:
+        if self.enabled and self.elapsed < 75000 and self.snapshot is not None and self.rng.random() < self.probability:
             w = self.unwrapped
             w.grid, w.carrying, w.agent_pos, w.agent_dir, w.step_count = copy.deepcopy(self.snapshot)
             obs = np.transpose(w.gen_obs()["image"], (2, 0, 1))
@@ -63,22 +64,25 @@ def evaluate(model, size, seed, postdoor):
     finally:
         env.close()
 
-def run(seed,arm,checkpoint=None):
+def run(seed,arm,checkpoint=None,probability=0.3):
+    if not 0 <= probability <= 1:
+        raise ValueError('Probability must be between zero and one')
     if checkpoint is None:
         checkpoint = Path(f"runs/formal_567/curriculum_567/seed_{seed}/checkpoints/step_600000.zip")
     if not checkpoint.is_file():
         raise FileNotFoundError(f"Supply a 600k curriculum checkpoint with --checkpoint: {checkpoint}")
     torch.set_num_threads(1)
-    out=Path(f"runs/postdoor_1m/{arm}/seed_{seed}")
+    label = f"replay_{probability:g}" if arm == "replay" and probability != 0.3 else arm
+    out=Path(f"runs/postdoor_1m/{label}/seed_{seed}")
     out.mkdir(parents=True,exist_ok=False)
-    env=DummyVecEnv([lambda i=i: DoorReplay(seed+i,arm=="replay") for i in range(4)])
+    env=DummyVecEnv([lambda i=i: DoorReplay(seed+i,arm=="replay",probability) for i in range(4)])
     model=PPO.load(checkpoint,env=env,device="cpu")
     assert model.num_timesteps==600000
     model.set_random_seed(seed)
     model.learn(total_timesteps=400000,reset_num_timesteps=False)
     assert model.num_timesteps==1000000
     model.save(out/"final_model")
-    write_json(out/"training.json",dict(steps=model.num_timesteps,extra_steps=sum(e.extra_steps for e in env.envs),extra_starts=sum(e.extra_starts for e in env.envs)))
+    write_json(out/"training.json",dict(replay_probability=probability if arm=="replay" else 0,steps=model.num_timesteps,extra_steps=sum(e.extra_steps for e in env.envs),extra_starts=sum(e.extra_starts for e in env.envs)))
     env.close()
     rows=[evaluate(model,size,s,post) for size in (6,8) for post in (False,True) for s in range(100000,100100)]
     write_csv(out/"episodes.csv",rows)
@@ -89,5 +93,6 @@ if __name__=="__main__":
     parser.add_argument("seed",type=int)
     parser.add_argument("arm",choices=["control","replay"])
     parser.add_argument("--checkpoint", type=Path, help="600k PPO checkpoint shared by both arms")
+    parser.add_argument("--probability", type=float, default=0.3)
     args=parser.parse_args()
-    run(args.seed,args.arm,args.checkpoint)
+    run(args.seed,args.arm,args.checkpoint,args.probability)
