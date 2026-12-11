@@ -19,3 +19,9 @@ The evaluator loads the 21 saved policies and writes 4,200 normal-start episodes
 Use the clean training-worktree commands on main to extract just the three 600k prefixes for training. In that worktree, `python stage_comparison.py 12 key` trains the last 400k steps and evaluates the resulting policy. Outputs go to `runs/stage_comparison/<arm>/seed_<seed>/`. If a model already exists under `runs/postdoor_1m/<arm>/seed_<seed>/final_model.zip`, this historical script loads it instead. Its model lookup does not check for finals in `runs/stage_comparison`; running it against a full extracted archive can retrain and overwrite files there.
 
 Run dense_prefix.py SEED for prefix seeds 0–2 and stage_validation.py SEED ARM for all 18 combinations, then plot_stage_dense.py. Validation uses 100 fixed 6×6 normal starts at 25k intervals. The merged validation_6x6.csv uses the dense prefix through 600k and continuation rows thereafter. Final policy weights were checked against the saved models.
+
+## Direct PPO validation and timing supplement
+
+Direct PPO (6×6 only, entropy coefficient 0.01) scored 268/300 on 6×6 and 169/300 on 8×8. The validation rerun matched the original final policy weights for seeds 0–2. See runs/only6_validation/baseline/seed_*/ for 20 checkpoints per seed and validation_episodes.csv (100 fixed maps per point including step zero). The 50k-interval plot and table are in outputs/case_study/pure6_validation.{png,svg,csv}.
+
+See outputs/stage_dense/efficiency_by_seed.csv for the six continuation seeds per arm (control, key, replay = after door opening). Estimated training minutes exclude evaluation. Each total includes the shared 600k prefix training time plus the final 400k elapsed time estimated from the PPO start timestamp to the original model save. Parallel workloads varied. The full and last-400k AUCs use normalized 6×6 validation success at 25k intervals.
