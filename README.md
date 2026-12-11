@@ -22,7 +22,7 @@ python evaluate_final.py data.zip runs.zip final-normal-start.csv
 
 程序用 CPU 加载 3 个 Direct PPO 和 18 个阶段实验最终模型，在 6×6 和 8×8 上执行确定性策略，逐 seed 显示结果，并汇总上表。输出 CSV 共 4,200 个正常起点回合，包含方法、seed、地图、成功标记、回报、步数和任务阶段。输出文件需使用新文件名。持钥匙和开门起点诊断的原始记录已包含在阶段实验归档中。
 
-### 复现阶段训练（会运行 PPO 训练）
+### 复现阶段训练
 
 以下示例从归档的 60 万步前缀训练到 100 万步，运行拿钥匙后 replay 的 seed 12。先从 **main 仓库根目录**执行，使用新的工作目录，并只提取三个前缀文件，使训练输入与已保存的最终模型分开。
 
@@ -42,13 +42,13 @@ MiniGrid DoorKey：PPO 与课程学习
 
 AIAA4220 期末仿真项目。研究问题：**在总计 100 万训练环境步的预算下，先在 5×5 上学习，能否改善 6×6 的学习效率与 8×8 的零样本泛化？**
 
-本项目包含可运行的实验流程。2026-11-12 已在本机完成两种方法各 3 个种子的正式实验，结果说明见 `docs/VERIFICATION.md`。原始评估数据、训练日志和图表已上传至 `results/`，18 份最终模型与 360 个检查点见[模型与检查点下载](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/releases/tag/experiment-models-v1)。`smoke` 输出仅用于检查程序，不可作为课程实验结论。
+2026-11-12 已在本机完成两种方法各 3 个种子的正式实验，结果说明见 `docs/VERIFICATION.md`。原始评估数据、训练日志和图表已上传至 `results/`，18 份最终模型与 360 个检查点见[模型与检查点下载](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/releases/tag/experiment-models-v1)。
 
 ## 已完成实验与数据
 
 两轮正式实验均已完成，数据、图表和解释见 [results/README.md](results/README.md)。修订轮唯一改变为 `ent_coef=0.01`，两种方法使用相同配置；原始轮全部保留。
 
-修订轮平均最终成功率：6×6 基线 97.33%、课程 98.33%；8×8 基线 65.67%、课程 74.33%。三个种子不足以确立普遍优势。课程没有显示明显的学习速度优势，不应沿用旧结果中的大幅提升叙述。
+修订轮平均最终成功率：6×6 基线 97.33%、课程 98.33%；8×8 基线 65.67%、课程 74.33%。两种方法的学习速度未见明显差异。
 
 运行修订实验：`python run_retraining.py`（全部六次、最多同时两次）；也可用 `python train.py --config configs/formal_entropy001.json --output runs/new_entropy001` 在新目录运行。原 `configs/formal.json` 保持不变，用于复现初始轮。
 
@@ -63,9 +63,9 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-如果当前目录已由 Codex 安装 `.venv`，直接激活即可；从 GitHub 克隆后需要重新创建虚拟环境。项目默认 CPU，每次运行只用一个 PyTorch 线程，适合先在笔记本试跑。Linux/NVIDIA 可传 `--device cuda`，但先测吞吐量再决定；MPS 也应先做兼容性验证。
+项目默认使用 CPU 和一个 PyTorch 线程。Linux/NVIDIA 环境可传入 `--device cuda`。
 
-`requirements.txt` 固定直接依赖；`requirements-lock-macos-arm64.txt`（如果存在）记录本机完整依赖。其他平台使用 requirements.txt 安装，并保存自己的 pip freeze，不要盲用 Mac 的平台锁文件。每次实验还会自动保存完整环境快照。
+`requirements.txt` 列出固定版本的直接依赖，`requirements-lock-macos-arm64.txt` 记录 macOS ARM64 的完整依赖。每次实验自动保存环境快照。
 
 ## 2. 先检查整个流程
 
@@ -75,7 +75,7 @@ python train.py --config configs/smoke.json --output runs/smoke
 python analyze.py --runs runs/smoke --output outputs/smoke
 ```
 
-短流程只训练每种方法 64 步，单种子，每个环境评估两回合。零成功率正常，主要检查观测、训练、切换环境、保存、重新加载、评估、统计和出图是否正常。脚本拒绝覆盖已有实验目录；重跑请用 `runs/smoke_2` 等新目录。
+短流程使用 1 个种子，每种方法训练 64 步，每个环境评估 2 个回合。重复运行时使用新的输出目录，例如 `runs/smoke_2`。
 
 ## 3. 正式实验
 
@@ -91,7 +91,7 @@ python train.py --config configs/formal.json --method baseline --seed 0 --output
 python train.py --config configs/formal.json --method curriculum --seed 0 --output runs/formal
 ```
 
-剩余种子用 1、2。不要在已有 `seed_0` 后直接运行默认全量命令；目录保护会阻止覆盖。当前不支持中断续训；失败目录保留供排查，重新运行请选择新输出根目录。
+分别运行时，将 `--seed` 改为 1、2 即可完成其余种子。中断后在新的输出根目录重新运行，原目录保留训练日志。
 
 | 内容 | Baseline | Curriculum |
 |---|---|---|
@@ -102,9 +102,7 @@ python train.py --config configs/formal.json --method curriculum --seed 0 --outp
 | 验证 | 每 5 万步，固定 100 回合的 6×6 | 相同 |
 | 最终测试 | 最后一个模型；6×6、8×8 各 100 回合 | 相同，不在 8×8 训练 |
 
-为保证准确预算，本项目显式选用 4 个环境、每个 rollout 250 步、batch_size=250，使 rollout 总步数 1000 整除 5 万、20 万、100 万。其他 PPO 参数见配置。**这不是声称教程提供了完整 DoorKey 最优超参数**；CNN 架构、128 维特征及不归一化图像来自官方教程，rollout/batch 配置是本项目为对齐预算作出的选择，需在报告说明。
-
-`DummyVecEnv` 在同一进程中推进 4 个环境，不是 4 个 CPU 进程。增加并行数会改变 rollout 大小；修改前应重新检查预算、batch 和对照公平性。
+CNN 架构、128 维特征和图像预处理沿用官方教程。项目通过 `DummyVecEnv` 在同一进程中运行 4 个环境，每个环境采集 250 步，每个 rollout 共 1,000 步，`batch_size=250`。这样每 5 万步的验证和 20 万步的环境切换都落在完整 rollout 的边界上。
 
 ## 4. 重新评估与录像
 
@@ -113,9 +111,7 @@ python evaluate.py --model runs/formal/baseline/seed_0/final_model.zip --config 
 python record_video.py --model runs/formal/curriculum/seed_0/final_model.zip --episode-seed 100000 --output outputs/videos/episode_100000.mp4
 ```
 
-8×8 录像增加 `--env-id MiniGrid-DoorKey-8x8-v0`。从最终结果 CSV 按 success=1/0 选择案例，分别保存至少两条成功、两条失败的轨迹与视频；若不存在足够案例，说明真实情况，不能伪造。录像同时生成 JSON，包含动作、位置、方向和奖励。
-
-单回合录像时长取决于步数，不保证 30–60 秒。课程最终演示需另外剪辑为 30–60 秒，可组合典型成功和失败片段，并标注方法、种子、环境、是否成功。
+8×8 录像增加 `--env-id MiniGrid-DoorKey-8x8-v0`。按最终结果 CSV 中的 `success` 字段选择成功或失败回合。录像同时生成 JSON 轨迹，包含动作、位置、方向和奖励。
 
 ## 5. 输出文件
 
@@ -131,9 +127,7 @@ python record_video.py --model runs/formal/curriculum/seed_0/final_model.zip --e
 
 `outputs/<experiment>/` 包含逐种子汇总、跨种子均值/标准差/bootstrap 区间、按种子配对的改进差值、学习曲线图和统计方法说明。正式汇总要求两种方法均具有全部配置种子。
 
-训练用验证种子为 10000–10099，最终测试种子为 100000–100099。两种方法使用同一列表。验证用于学习曲线，最终测试只评估最后模型；**不要用最终测试结果选择课程比例或超参数**。需要调参时另建开发配置，并在正式实验前冻结。
-
-默认 20万/80万课程比例是预设实验方案，不保证超过基线。三种子区间仅作描述，样本少，不能夸大显著性。
+两种方法使用相同的地图种子。学习曲线使用验证地图 10000–10099，最后一个模型在测试地图 100000–100099 上评估。
 
 ## 来源
 
