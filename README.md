@@ -1,5 +1,14 @@
 # AIAA4220-P3-MiniGrid
 
+## Code and data for the final report
+
+| Report component | Archived code and data |
+|---|---|
+| Direct PPO baseline (3 seeds) | [Baseline models and episode records, commit `2e6be65`](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/tree/2e6be6574594fda2b74a1b23e099d65c51402fb2/results/three_experiment_archive) |
+| No replay, replay after key pickup, and replay after door opening (6 seeds each) | [Replay experiment archive and validation curves, commit `c4eebf1`](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/tree/c4eebf15f3c90fe49f0042e65e0b5b125b9155b0/results/stage_comparison) |
+
+The reported experiments used MiniGrid 3.1.0 and Stable-Baselines3 2.7.1. To reproduce the final 6×6 and 8×8 normal-start results from the saved models, follow the [evaluation instructions](#evaluate-final-models).
+
 ## Final report experiments · 最终报告实验
 
 报告比较三种晚期训练设置：普通起点（No replay）、拿钥匙后 replay、开门后 replay。每个策略的训练预算为 100 万环境步。报告以 6×6 完整任务成功率为课程主指标，以 8×8 正常起点成功率衡量零样本迁移。[固定版本的实验归档与验证曲线](https://github.com/Oasis109/AIAA4220-P3-MiniGrid/tree/c4eebf15f3c90fe49f0042e65e0b5b125b9155b0/results/stage_comparison)
@@ -11,6 +20,8 @@
 | Replay after door opening | 572/600（95.33%） | 418/600（69.67%） |
 
 每组使用训练 seed 0、1、2、12、13、14，各测试相同的 100 张地图（地图 seed 100000–100099）。三个早期训练前缀分别由 0/12、1/13、2/14 共享。旧实验的 0–2 已计入这六个 seed，每个方法与 seed 的组合只计一次。Direct PPO 单列为三个 seed 的复现基线。下方历史实验中的 74.33% 对应另一批标准课程模型。
+
+<a id="evaluate-final-models"></a>
 
 ### 从保存的模型复核成绩（仅评估）
 
